@@ -1,6 +1,6 @@
 export type Locale = 'pt' | 'en' | 'es' | 'fr' | 'de';
 
-export type MenuTabId = 'share' | 'mains' | 'groups' | 'desserts';
+export type MenuTabId = 'starters' | 'share' | 'mains' | 'groups' | 'desserts';
 
 export interface MenuDish {
   id: string;
@@ -241,18 +241,53 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       avgPriceNote: 'Preço médio aprox. 26 €',
       downloadPdfCta: 'Carta Editorial (PDF)',
       tabs: {
+        starters: 'Para Começar',
         share: 'Para Partilhar',
         mains: 'Pratos Principais',
         groups: 'Para Grupos & Partilha',
         desserts: 'Só Mais Uma (Sobremesas)',
       },
       tabDescriptions: {
+        starters: 'Pão artesanal de massa mãe, azeitonas e queijos para abrir o apetite.',
         share: 'Entradas e pratos de centro de mesa para começar sem cerimónias.',
-        mains: 'Cortes suculentos na brasa e clássicos portugueses com assinatura da casa.',
+        mains: 'Carnes na brasa, peixes do Atlântico e clássicos portugueses com assinatura da casa.',
         groups: 'A nossa tábua icónica pensada para celebrar à volta da mesa.',
         desserts: 'Porque a última colherada nunca é demais.',
       },
       items: {
+        starters: [
+          {
+            id: 'cestinho-pao',
+            name: 'Cestinho de pão',
+            price: '3 €',
+            description: 'Pão artesanal de massa mãe servido quente.',
+          },
+          {
+            id: 'azeitonas-azeite',
+            name: 'Azeitonas e azeite',
+            price: '3,50 €',
+            description: 'Azeitonas temperadas e azeite virgem extra português.',
+          },
+          {
+            id: 'manteiga-porcao',
+            name: 'Manteiga',
+            price: '1,50 €',
+            unit: '/ porção',
+            description: 'Porção individual de manteiga para acompanhar o pão.',
+          },
+          {
+            id: 'queijo-seco',
+            name: 'Queijo seco',
+            price: '7,50 €',
+            description: 'Queijo curado português de sabor intenso.',
+          },
+          {
+            id: 'queijo-cabra-atabafado',
+            name: 'Queijo de cabra atabafado',
+            price: '8,50 €',
+            description: 'Queijo de cabra servido com redução balsâmica.',
+          },
+        ],
         share: [
           {
             id: 'camarao-sem-juizo',
@@ -274,6 +309,13 @@ export const CONTENT: Record<Locale, LocaleContent> = {
             description: 'Atum braseado, sriracha, molho ponzu, sésamo tostado e cebolinho.',
           },
           {
+            id: 'tacos-fora-da-lei',
+            name: 'Tacos fora da lei',
+            price: '18 €',
+            description:
+              'Fraldinha na brasa, maionese de manga e caril, pickle de cebola roxa, cebola crocante, coentros e lima.',
+          },
+          {
             id: 'camarao-bang-bang',
             name: 'Camarão bang bang',
             price: '16 €',
@@ -287,11 +329,30 @@ export const CONTENT: Record<Locale, LocaleContent> = {
               'Frango karaage crocante, crème fraîche, maionese sriracha, ovas tobiko e cebola confitada com bacon.',
           },
           {
+            id: 'pica-pau-lombo',
+            name: 'Pica-pau de lombo',
+            price: '14,90 €',
+            description: 'Cubos de lombo de novilho salteados com alho, vinho, mostarda e especiarias.',
+          },
+          {
             id: 'bimis-segundas-intencoes',
             name: 'Bimis com segundas intenções',
             price: '13 €',
             description:
               'Bimis assados, molho dirty caesar com alho assado, cebola crocante e mel picante.',
+          },
+          {
+            id: 'dirty-fries',
+            name: 'Dirty Fries',
+            price: '13 €',
+            description:
+              'Batata frita estaladiça com molho de francesinha, chouriço, jalapeños, Queijo da Serra e cebola crocante.',
+          },
+          {
+            id: 'alheira-mel-queijo-serra',
+            name: 'Alheira com mel e queijo da serra',
+            price: '9 €',
+            description: 'Alheira tradicional servida com fio de mel e Queijo da Serra cremoso.',
           },
           {
             id: 'croquetes-novilho',
@@ -303,11 +364,31 @@ export const CONTENT: Record<Locale, LocaleContent> = {
         ],
         mains: [
           {
+            id: 'moqueca-sem-vergonha',
+            name: 'Moqueca sem vergonha',
+            price: '35 €',
+            description: 'Corvina e camarão em leite de coco, lima, coentros frescos e arroz basmati.',
+          },
+          {
             id: 'fraldinha-brasa',
             name: 'Fraldinha na brasa',
             price: '32,50 €',
             description:
               'Fraldinha grelhada no ponto, chimichurri de alho assado, batata frita estaladiça e tomate cherry assado.',
+          },
+          {
+            id: 'pato-confitado',
+            name: 'Pato confitado',
+            price: '31 €',
+            description:
+              'Pato confitado servido com arroz cremoso de cogumelos, queijo da ilha, cebola crocante, mel e laranja.',
+          },
+          {
+            id: 'robalo-sem-pudor',
+            name: 'Robalo sem pudor',
+            price: '27 €',
+            description:
+              'Filete de robalo acompanhado de arroz cremoso de limão e coentros, amêijoa e presunto crocante.',
           },
           {
             id: 'trinchadinho',
@@ -324,11 +405,24 @@ export const CONTENT: Record<Locale, LocaleContent> = {
               'Bife da alcatra na frigideira, ovo estrelado, presunto curado, batata frita e molho clássico da casa.',
           },
           {
+            id: 'caril-camarao-maca-verde',
+            name: 'Caril de camarão com maçã verde',
+            price: '25 €',
+            description:
+              'Camarão envolvido em caril aromático com maçã verde, leite de coco, lima, coentros e arroz basmati.',
+          },
+          {
             id: 'prego-lombo',
             name: 'Prego do lombo',
             price: '22 €',
             description:
               'Lombo de novilho em bolo do caco, presunto, Queijo da Serra, maionese de alho e ervas, acompanhado de batata frita.',
+          },
+          {
+            id: 'arroz-cremoso-camarao',
+            name: 'Arroz cremoso de limão, coentros e camarão',
+            price: '18 €',
+            description: 'Arroz cremoso perfumado com limão, coentros frescos e camarão salteado.',
           },
         ],
         groups: [
@@ -540,18 +634,53 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       avgPriceNote: 'Average spend approx. €26',
       downloadPdfCta: 'Editorial Menu (PDF)',
       tabs: {
+        starters: 'To Start',
         share: 'To Share',
         mains: 'Main Courses',
         groups: 'For Groups & Sharing',
         desserts: 'Just One More (Desserts)',
       },
       tabDescriptions: {
+        starters: 'Artisan sourdough bread, olives, and Portuguese cheeses to open the table.',
         share: 'Starters and table-center sharing plates full of character.',
-        mains: 'Flame-grilled cuts and Portuguese bistro classics done our way.',
+        mains: 'Flame-grilled cuts, Atlantic seafood, and Portuguese bistro classics.',
         groups: 'Our signature centerpiece platter built for celebratory tables.',
         desserts: 'Because there is always room for one final spoonful.',
       },
       items: {
+        starters: [
+          {
+            id: 'cestinho-pao',
+            name: 'Cestinho de pão',
+            price: '3 €',
+            description: 'Warm artisan sourdough bread basket.',
+          },
+          {
+            id: 'azeitonas-azeite',
+            name: 'Azeitonas e azeite',
+            price: '3,50 €',
+            description: 'Marinated olives with Portuguese extra-virgin olive oil.',
+          },
+          {
+            id: 'manteiga-porcao',
+            name: 'Manteiga',
+            price: '1,50 €',
+            unit: '/ portion',
+            description: 'Individual butter serving for the bread basket.',
+          },
+          {
+            id: 'queijo-seco',
+            name: 'Queijo seco',
+            price: '7,50 €',
+            description: 'Aged Portuguese cured cheese.',
+          },
+          {
+            id: 'queijo-cabra-atabafado',
+            name: 'Queijo de cabra atabafado',
+            price: '8,50 €',
+            description: 'Warm goat cheese finished with balsamic glaze.',
+          },
+        ],
         share: [
           {
             id: 'camarao-sem-juizo',
@@ -573,6 +702,13 @@ export const CONTENT: Record<Locale, LocaleContent> = {
             description: 'Torched tuna, sriracha, ponzu glaze, toasted sesame, and chives.',
           },
           {
+            id: 'tacos-fora-da-lei',
+            name: 'Tacos fora da lei',
+            price: '18 €',
+            description:
+              'Grilled flank steak, mango-curry mayo, pickled red onion, crispy shallots, coriander, and lime.',
+          },
+          {
             id: 'camarao-bang-bang',
             name: 'Camarão bang bang',
             price: '16 €',
@@ -586,11 +722,30 @@ export const CONTENT: Record<Locale, LocaleContent> = {
               'Crispy karaage chicken, crème fraîche, sriracha mayo, tobiko, and bacon-confit onions.',
           },
           {
+            id: 'pica-pau-lombo',
+            name: 'Pica-pau de lombo',
+            price: '14,90 €',
+            description: 'Pan-seared beef tenderloin strips with garlic, white wine, mustard, and spices.',
+          },
+          {
             id: 'bimis-segundas-intencoes',
             name: 'Bimis com segundas intenções',
             price: '13 €',
             description:
               'Roasted broccolini, roasted-garlic dirty Caesar dressing, crispy shallots, and hot honey.',
+          },
+          {
+            id: 'dirty-fries',
+            name: 'Dirty Fries',
+            price: '13 €',
+            description:
+              'Crispy fries topped with francesinha sauce, chorizo, jalapeños, Serra da Estrela cheese, and crispy onion.',
+          },
+          {
+            id: 'alheira-mel-queijo-serra',
+            name: 'Alheira com mel e queijo da serra',
+            price: '9 €',
+            description: 'Traditional Portuguese alheira sausage with honey and creamy Serra da Estrela cheese.',
           },
           {
             id: 'croquetes-novilho',
@@ -602,11 +757,31 @@ export const CONTENT: Record<Locale, LocaleContent> = {
         ],
         mains: [
           {
+            id: 'moqueca-sem-vergonha',
+            name: 'Moqueca sem vergonha',
+            price: '35 €',
+            description: 'Meagre fish and prawns simmered in coconut milk, lime, coriander, and basmati rice.',
+          },
+          {
             id: 'fraldinha-brasa',
             name: 'Fraldinha na brasa',
             price: '32,50 €',
             description:
               'Char-grilled flank steak, roasted-garlic chimichurri, crisp fries, and roasted cherry tomatoes.',
+          },
+          {
+            id: 'pato-confitado',
+            name: 'Pato confitado',
+            price: '31 €',
+            description:
+              'Confit duck leg with creamy mushroom rice, São Jorge island cheese, crispy onion, honey, and orange.',
+          },
+          {
+            id: 'robalo-sem-pudor',
+            name: 'Robalo sem pudor',
+            price: '27 €',
+            description:
+              'Sea bass fillet served with creamy lemon-coriander rice, clams, and crispy cured presunto.',
           },
           {
             id: 'trinchadinho',
@@ -623,11 +798,24 @@ export const CONTENT: Record<Locale, LocaleContent> = {
               'Pan-seared rump steak, fried egg, cured presunto ham, crisp fries, and classic house pan sauce.',
           },
           {
+            id: 'caril-camarao-maca-verde',
+            name: 'Caril de camarão com maçã verde',
+            price: '25 €',
+            description:
+              'Prawns in fragrant green-apple curry with coconut milk, lime, coriander, and basmati rice.',
+          },
+          {
             id: 'prego-lombo',
             name: 'Prego do lombo',
             price: '22 €',
             description:
               'Beef tenderloin steak sandwich on bolo do caco, presunto, Serra da Estrela cheese, garlic-herb mayo, and fries.',
+          },
+          {
+            id: 'arroz-cremoso-camarao',
+            name: 'Arroz cremoso de limão, coentros e camarão',
+            price: '18 €',
+            description: 'Creamy lemon and fresh coriander rice finished with sautéed prawns.',
           },
         ],
         groups: [
@@ -839,18 +1027,53 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       avgPriceNote: 'Ticket medio aprox. 26 €',
       downloadPdfCta: 'Carta Editorial (PDF)',
       tabs: {
+        starters: 'Para Empezar',
         share: 'Para Compartir',
         mains: 'Platos Principales',
         groups: 'Grupos y Para Compartir',
         desserts: 'Solo Uno Más (Postres)',
       },
       tabDescriptions: {
+        starters: 'Pan artesanal de masa madre, aceitunas y quesos portugueses para abrir boca.',
         share: 'Entrantes y platos al centro llenos de carácter.',
-        mains: 'Cortes a la brasa y clásicos portugueses con sello propio.',
+        mains: 'Cortes a la brasa, pescados atlánticos y clásicos portugueses con sello propio.',
         groups: 'Nuestra gran tabla diseñada para celebrar alrededor de la mesa.',
         desserts: 'Porque siempre hay sitio para una última cucharada.',
       },
       items: {
+        starters: [
+          {
+            id: 'cestinho-pao',
+            name: 'Cestinho de pão',
+            price: '3 €',
+            description: 'Pan artesanal de masa madre recién horneado.',
+          },
+          {
+            id: 'azeitonas-azeite',
+            name: 'Azeitonas e azeite',
+            price: '3,50 €',
+            description: 'Aceitunas aliñadas con aceite de oliva virgen extra.',
+          },
+          {
+            id: 'manteiga-porcao',
+            name: 'Manteiga',
+            price: '1,50 €',
+            unit: '/ ración',
+            description: 'Porción individual de mantequilla para acompañar el pan.',
+          },
+          {
+            id: 'queijo-seco',
+            name: 'Queijo seco',
+            price: '7,50 €',
+            description: 'Queso curado portugués.',
+          },
+          {
+            id: 'queijo-cabra-atabafado',
+            name: 'Queijo de cabra atabafado',
+            price: '8,50 €',
+            description: 'Queso de cabra con reducción de vinagre balsámico.',
+          },
+        ],
         share: [
           {
             id: 'camarao-sem-juizo',
@@ -872,6 +1095,13 @@ export const CONTENT: Record<Locale, LocaleContent> = {
             description: 'Atún flameado, sriracha, salsa ponzu, sésamo tostado y cebollino.',
           },
           {
+            id: 'tacos-fora-da-lei',
+            name: 'Tacos fora da lei',
+            price: '18 €',
+            description:
+              'Vacío a la brasa, mayonesa de mango y curry, encurtido de cebolla morada, cebolla crujiente, cilantro y lima.',
+          },
+          {
             id: 'camarao-bang-bang',
             name: 'Camarão bang bang',
             price: '16 €',
@@ -885,11 +1115,30 @@ export const CONTENT: Record<Locale, LocaleContent> = {
               'Pollo karaage crujiente, crème fraîche, mayo sriracha, tobiko y cebolla confitada con bacon.',
           },
           {
+            id: 'pica-pau-lombo',
+            name: 'Pica-pau de lombo',
+            price: '14,90 €',
+            description: 'Dados de solomillo de ternera salteados con ajo, vino, mostaza y especias.',
+          },
+          {
             id: 'bimis-segundas-intencoes',
             name: 'Bimis com segundas intenções',
             price: '13 €',
             description:
               'Bimi asado, salsa dirty Caesar de ajo asado, cebolla crujiente y miel picante.',
+          },
+          {
+            id: 'dirty-fries',
+            name: 'Dirty Fries',
+            price: '13 €',
+            description:
+              'Patatas fritas con salsa de francesinha, chorizo, jalapeños, Queso da Serra y cebolla crujiente.',
+          },
+          {
+            id: 'alheira-mel-queijo-serra',
+            name: 'Alheira com mel e queijo da serra',
+            price: '9 €',
+            description: 'Alheira tradicional portuguesa con miel y Queso da Serra.',
           },
           {
             id: 'croquetes-novilho',
@@ -901,11 +1150,31 @@ export const CONTENT: Record<Locale, LocaleContent> = {
         ],
         mains: [
           {
+            id: 'moqueca-sem-vergonha',
+            name: 'Moqueca sem vergonha',
+            price: '35 €',
+            description: 'Corvina y langostinos con leche de coco, lima, cilantro y arroz basmati.',
+          },
+          {
             id: 'fraldinha-brasa',
             name: 'Fraldinha na brasa',
             price: '32,50 €',
             description:
               'Vacío a la brasa, chimichurri de ajo asado, patatas fritas y tomates cherry asados.',
+          },
+          {
+            id: 'pato-confitado',
+            name: 'Pato confitado',
+            price: '31 €',
+            description:
+              'Pato confitado con arroz cremoso de setas, queso de las Azores, cebolla crujiente, miel y naranja.',
+          },
+          {
+            id: 'robalo-sem-pudor',
+            name: 'Robalo sem pudor',
+            price: '27 €',
+            description:
+              'Lomo de lubina con arroz cremoso de limón y cilantro, almejas y presunto crujiente.',
           },
           {
             id: 'trinchadinho',
@@ -922,11 +1191,24 @@ export const CONTENT: Record<Locale, LocaleContent> = {
               'Filete de cadera a la sartén, huevo frito, jamón curado presunto, patatas fritas y salsa clásica.',
           },
           {
+            id: 'caril-camarao-maca-verde',
+            name: 'Caril de camarão com maçã verde',
+            price: '25 €',
+            description:
+              'Langostinos al curry aromático con manzana verde, leche de coco, lima, cilantro y arroz basmati.',
+          },
+          {
             id: 'prego-lombo',
             name: 'Prego do lombo',
             price: '22 €',
             description:
               'Bocadillo de solomillo en bolo do caco, presunto, queso da Serra, mayonesa de ajo y hierbas con patatas fritas.',
+          },
+          {
+            id: 'arroz-cremoso-camarao',
+            name: 'Arroz cremoso de limão, coentros e camarão',
+            price: '18 €',
+            description: 'Arroz cremoso perfumado al limón, cilantro fresco y langostinos salteados.',
           },
         ],
         groups: [
@@ -1138,18 +1420,53 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       avgPriceNote: 'Prix moyen env. 26 €',
       downloadPdfCta: 'Carte Éditoriale (PDF)',
       tabs: {
+        starters: 'Pour Commencer',
         share: 'À Partager',
         mains: 'Plats Principaux',
         groups: 'Groupes & Partage',
         desserts: 'Encore Une (Desserts)',
       },
       tabDescriptions: {
+        starters: 'Pain artisanal au levain, olives marinées et fromages portugais.',
         share: 'Entrées et assiettes de partage pleines de caractère.',
-        mains: 'Pièces grillées à la braise et classiques portugais revisités.',
+        mains: 'Pièces grillées à la braise, poissons de l’Atlantique et classiques revisités.',
         groups: 'Notre grande planche signature pour célébrer autour de la table.',
         desserts: 'Parce qu’il reste toujours une place pour la dernière cuillerée.',
       },
       items: {
+        starters: [
+          {
+            id: 'cestinho-pao',
+            name: 'Cestinho de pão',
+            price: '3 €',
+            description: 'Corbeille de pain artisanal au levain.',
+          },
+          {
+            id: 'azeitonas-azeite',
+            name: 'Azeitonas e azeite',
+            price: '3,50 €',
+            description: 'Olives assaisonnées et huile d’olive vierge extra.',
+          },
+          {
+            id: 'manteiga-porcao',
+            name: 'Manteiga',
+            price: '1,50 €',
+            unit: '/ portion',
+            description: 'Portion individuelle de beurre.',
+          },
+          {
+            id: 'queijo-seco',
+            name: 'Queijo seco',
+            price: '7,50 €',
+            description: 'Fromage sec affiné portugais.',
+          },
+          {
+            id: 'queijo-cabra-atabafado',
+            name: 'Queijo de cabra atabafado',
+            price: '8,50 €',
+            description: 'Fromage de chèvre relevé au vinaigre balsamique.',
+          },
+        ],
         share: [
           {
             id: 'camarao-sem-juizo',
@@ -1171,6 +1488,13 @@ export const CONTENT: Record<Locale, LocaleContent> = {
             description: 'Thon snacké à la flamme, sriracha, sauce ponzu, sésame et ciboulette.',
           },
           {
+            id: 'tacos-fora-da-lei',
+            name: 'Tacos fora da lei',
+            price: '18 €',
+            description:
+              'Bavette grillée à la braise, mayo mangue-curry, pickles d’oignon rouge, oignons frits, coriandre et citron vert.',
+          },
+          {
             id: 'camarao-bang-bang',
             name: 'Camarão bang bang',
             price: '16 €',
@@ -1184,11 +1508,30 @@ export const CONTENT: Record<Locale, LocaleContent> = {
               'Poulet karaage croustillant, crème fraîche, mayo sriracha, tobiko et oignons confits au bacon.',
           },
           {
+            id: 'pica-pau-lombo',
+            name: 'Pica-pau de lombo',
+            price: '14,90 €',
+            description: 'Dés de filet de bœuf sautés à l’ail, vin blanc, moutarde et épices.',
+          },
+          {
             id: 'bimis-segundas-intencoes',
             name: 'Bimis com segundas intenções',
             price: '13 €',
             description:
               'Brocolini rôti, sauce dirty Caesar à l’ail rôti, oignons frits et miel épicé.',
+          },
+          {
+            id: 'dirty-fries',
+            name: 'Dirty Fries',
+            price: '13 €',
+            description:
+              'Frites croustillantes, sauce francesinha, chorizo, jalapeños, Queijo da Serra et oignons frits.',
+          },
+          {
+            id: 'alheira-mel-queijo-serra',
+            name: 'Alheira com mel e queijo da serra',
+            price: '9 €',
+            description: 'Alheira portugaise traditionnelle au miel et fromage Queijo da Serra.',
           },
           {
             id: 'croquetes-novilho',
@@ -1200,11 +1543,31 @@ export const CONTENT: Record<Locale, LocaleContent> = {
         ],
         mains: [
           {
+            id: 'moqueca-sem-vergonha',
+            name: 'Moqueca sem vergonha',
+            price: '35 €',
+            description: 'Maigre et crevettes au lait de coco, citron vert, coriandre et riz basmati.',
+          },
+          {
             id: 'fraldinha-brasa',
             name: 'Fraldinha na brasa',
             price: '32,50 €',
             description:
               'Bavette grillée à la braise, chimichurri à l’ail rôti, frites maison et tomates cerises rôties.',
+          },
+          {
+            id: 'pato-confitado',
+            name: 'Pato confitado',
+            price: '31 €',
+            description:
+              'Canard confit servi avec riz crémeux aux champignons, fromage des Açores, oignons frits, miel et orange.',
+          },
+          {
+            id: 'robalo-sem-pudor',
+            name: 'Robalo sem pudor',
+            price: '27 €',
+            description:
+              'Filet de bar accompagné d’un riz crémeux au citron et coriandre, palourdes et presunto croustillant.',
           },
           {
             id: 'trinchadinho',
@@ -1221,11 +1584,24 @@ export const CONTENT: Record<Locale, LocaleContent> = {
               'Rumsteck poêlé, œuf au plat, jambon cru presunto, frites et sauce maison classique.',
           },
           {
+            id: 'caril-camarao-maca-verde',
+            name: 'Caril de camarão com maçã verde',
+            price: '25 €',
+            description:
+              'Crevettes au curry parfumé et pomme verte, lait de coco, citron vert, coriandre et riz basmati.',
+          },
+          {
             id: 'prego-lombo',
             name: 'Prego do lombo',
             price: '22 €',
             description:
               'Sandwich de filet de bœuf en bolo do caco, presunto, fromage Queijo da Serra, mayo ail-herbes et frites.',
+          },
+          {
+            id: 'arroz-cremoso-camarao',
+            name: 'Arroz cremoso de limão, coentros e camarão',
+            price: '18 €',
+            description: 'Riz crémeux au citron, coriandre fraîche et crevettes sautées.',
           },
         ],
         groups: [
@@ -1437,18 +1813,53 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       avgPriceNote: 'Durchschnittspreis ca. 26 €',
       downloadPdfCta: 'Speisekarte (PDF)',
       tabs: {
+        starters: 'Couvert & Käse',
         share: 'Para Partilhar (Zum Teilen)',
         mains: 'Hauptgerichte',
         groups: 'Für Gruppen & Sharing',
         desserts: 'Só Mais Uma (Desserts)',
       },
       tabDescriptions: {
+        starters: 'Sauerteigbrot, marinierte Oliven und portugiesischer Käse zum Ankommen.',
         share: 'Kleine Teller und Vorspeisen zum Teilen mitten auf dem Tisch.',
-        mains: 'Gegrillte Cuts und portugiesische Klassiker mit moderner Handschrift.',
+        mains: 'Gegrillte Cuts, Atlantikfisch und portugiesische Klassiker mit moderner Handschrift.',
         groups: 'Unsere große Sharing-Platte für gesellige Runden.',
         desserts: 'Weil ein letzter Löffel immer noch Platz hat.',
       },
       items: {
+        starters: [
+          {
+            id: 'cestinho-pao',
+            name: 'Cestinho de pão',
+            price: '3 €',
+            description: 'Warmer Brotkorb mit hausgemachtem Sauerteigbrot.',
+          },
+          {
+            id: 'azeitonas-azeite',
+            name: 'Azeitonas e azeite',
+            price: '3,50 €',
+            description: 'Marinierte Oliven mit portugiesischem Olivenöl extra vergine.',
+          },
+          {
+            id: 'manteiga-porcao',
+            name: 'Manteiga',
+            price: '1,50 €',
+            unit: '/ Port.',
+            description: 'Einzelportion Butter zum Brotkorb.',
+          },
+          {
+            id: 'queijo-seco',
+            name: 'Queijo seco',
+            price: '7,50 €',
+            description: 'Gereifter portugiesischer Hartkäse.',
+          },
+          {
+            id: 'queijo-cabra-atabafado',
+            name: 'Queijo de cabra atabafado',
+            price: '8,50 €',
+            description: 'Ziegenkäse mit feiner Balsamico-Reduktion.',
+          },
+        ],
         share: [
           {
             id: 'camarao-sem-juizo',
@@ -1470,6 +1881,13 @@ export const CONTENT: Record<Locale, LocaleContent> = {
             description: 'Geflämmter Thunfisch, Sriracha, Ponzu, gerösteter Sesam und Schnittlauch.',
           },
           {
+            id: 'tacos-fora-da-lei',
+            name: 'Tacos fora da lei',
+            price: '18 €',
+            description:
+              'Gegrilltes Flanksteak, Mango-Curry-Mayo, eingelegte rote Zwiebeln, Röstzwiebeln, Koriander und Limette.',
+          },
+          {
             id: 'camarao-bang-bang',
             name: 'Camarão bang bang',
             price: '16 €',
@@ -1483,11 +1901,30 @@ export const CONTENT: Record<Locale, LocaleContent> = {
               'Knuspriges Karaage-Hähnchen, Crème fraîche, Sriracha-Mayo, Tobiko und konfierte Zwiebeln mit Bacon.',
           },
           {
+            id: 'pica-pau-lombo',
+            name: 'Pica-pau de lombo',
+            price: '14,90 €',
+            description: 'Rinderfilet-Würfel in Knoblauch, Weißwein, Senf und Gewürzen geschwenkt.',
+          },
+          {
             id: 'bimis-segundas-intencoes',
             name: 'Bimis com segundas intenções',
             price: '13 €',
             description:
               'Gerösteter Brokkolini, Dirty Caesar mit geröstetem Knoblauch, Röstzwiebeln und scharfer Honig.',
+          },
+          {
+            id: 'dirty-fries',
+            name: 'Dirty Fries',
+            price: '13 €',
+            description:
+              'Knusprige Pommes mit Francesinha-Sauce, Chorizo, Jalapeños, Queijo da Serra und Röstzwiebeln.',
+          },
+          {
+            id: 'alheira-mel-queijo-serra',
+            name: 'Alheira com mel e queijo da serra',
+            price: '9 €',
+            description: 'Traditionelle Alheira-Wurst verfeinert mit Honig und cremigem Queijo da Serra.',
           },
           {
             id: 'croquetes-novilho',
@@ -1499,11 +1936,31 @@ export const CONTENT: Record<Locale, LocaleContent> = {
         ],
         mains: [
           {
+            id: 'moqueca-sem-vergonha',
+            name: 'Moqueca sem vergonha',
+            price: '35 €',
+            description: 'Adlerfisch und Garnelen in Kokosmilch, Limette, Koriander und Basmatireis.',
+          },
+          {
             id: 'fraldinha-brasa',
             name: 'Fraldinha na brasa',
             price: '32,50 €',
             description:
               'Gegrilltes Flanksteak, Chimichurri mit geröstetem Knoblauch, Pommes und geröstete Kirschtomaten.',
+          },
+          {
+            id: 'pato-confitado',
+            name: 'Pato confitado',
+            price: '31 €',
+            description:
+              'Konfierte Ente mit cremigem Pilzreis, Azoren-Käse, Röstzwiebeln, Honig und Orange.',
+          },
+          {
+            id: 'robalo-sem-pudor',
+            name: 'Robalo sem pudor',
+            price: '27 €',
+            description:
+              'Wolfsbarschfilet auf cremigem Zitronen-Koriander-Reis mit Venusmuscheln und knusprigem Presunto.',
           },
           {
             id: 'trinchadinho',
@@ -1520,11 +1977,24 @@ export const CONTENT: Record<Locale, LocaleContent> = {
               'Hüftsteak aus der Pfanne, Spiegelei, gereifter Presunto, Pommes und klassische Haussauce.',
           },
           {
+            id: 'caril-camarao-maca-verde',
+            name: 'Caril de camarão com maçã verde',
+            price: '25 €',
+            description:
+              'Garnelen in aromatischem Curry mit grünem Apfel, Kokosmilch, Limette, Koriander und Basmatireis.',
+          },
+          {
             id: 'prego-lombo',
             name: 'Prego do lombo',
             price: '22 €',
             description:
               'Rinderfilet-Steak-Sandwich im Bolo do Caco, Presunto, Queijo da Serra, Knoblauch-Kräuter-Mayo und Pommes.',
+          },
+          {
+            id: 'arroz-cremoso-camarao',
+            name: 'Arroz cremoso de limão, coentros e camarão',
+            price: '18 €',
+            description: 'Cremiger Risotto-Reis mit Zitrone, frischem Koriander und gebratenen Garnelen.',
           },
         ],
         groups: [

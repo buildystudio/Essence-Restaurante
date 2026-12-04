@@ -11,8 +11,9 @@ import {
 
 test('all 5 locales contain identical menu dish counts and exact prices', () => {
   const expectedCounts: Record<MenuTabId, number> = {
-    share: 7,
-    mains: 4,
+    starters: 5,
+    share: 11,
+    mains: 9,
     groups: 1,
     desserts: 2,
   };

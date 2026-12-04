@@ -26,7 +26,7 @@ interface MenuSectionProps {
   onOpenReserve: (presetGuests?: number) => void;
 }
 
-const TAB_ORDER: MenuTabId[] = ['share', 'mains', 'groups', 'desserts'];
+const TAB_ORDER: MenuTabId[] = ['starters', 'share', 'mains', 'groups', 'desserts'];
 
 export default function MenuSection({
   locale,
