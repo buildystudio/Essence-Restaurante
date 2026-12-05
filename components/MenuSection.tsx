@@ -4,8 +4,10 @@ import { KeyboardEvent, useRef, useState } from 'react';
 import Image from 'next/image';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { ArrowUpRight, FileText } from 'lucide-react';
-import tartareImg from '@/src/assets/images/dish_beef_tartare_1796409576456.jpg';
-import steakImg from '@/src/assets/images/dish_grilled_steak_1796409576907.jpg';
+import tartareImg from '@/src/assets/images/essence-dish-tartare.jpg';
+import moquecaImg from '@/src/assets/images/essence-dish-moqueca.jpg';
+import patoImg from '@/src/assets/images/essence-dish-pato.jpg';
+import robaloImg from '@/src/assets/images/essence-dish-robalo.jpg';
 import {
   LOCALES,
   Locale,
@@ -40,6 +42,33 @@ export default function MenuSection({
   const shouldReduceMotion = useReducedMotion();
 
   const dishes = content.menu.items[activeTab];
+
+  const dishGallery = [
+    {
+      index: '01',
+      src: tartareImg,
+      alt: 'Tártaro sem cerimónias — beef tartare on toasted brioche with grated parmesan and chives at Essence Restaurante',
+      caption: content.menu.photoTartareCaption,
+    },
+    {
+      index: '02',
+      src: moquecaImg,
+      alt: 'Moqueca sem vergonha — corvina and prawns in golden coconut-lime sauce at Essence Restaurante',
+      caption: content.menu.photoMoquecaCaption,
+    },
+    {
+      index: '03',
+      src: patoImg,
+      alt: 'Pato confitado — crispy duck served over creamy mushroom risotto with Portuguese red wine at Essence Restaurante',
+      caption: content.menu.photoPatoCaption,
+    },
+    {
+      index: '04',
+      src: robaloImg,
+      alt: 'Robalo sem pudor — seared sea bass fillet with sweet potato purée and greens on marble table at Essence Restaurante',
+      caption: content.menu.photoRobaloCaption,
+    },
+  ];
 
   const selectTab = (nextTab: MenuTabId) => {
     if (nextTab === activeTab) return;
@@ -85,13 +114,13 @@ export default function MenuSection({
             <div className="flex items-center gap-3">
               <span
                 aria-hidden="true"
-                className="h-[1px] w-8 bg-[#9A4B2A]"
+                className="h-[1px] w-8 bg-[#7D1E28]"
               />
-              <p className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-[#9A4B2A]">
+              <p className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-[#7D1E28]">
                 {content.menu.kicker}
               </p>
             </div>
-            <h2 className="mt-4 font-serif text-[clamp(2.1rem,3.8vw,3.3rem)] font-medium leading-[1.06] tracking-[-0.02em] text-[#161311] text-balance">
+            <h2 className="mt-4 font-serif text-[clamp(2.1rem,3.8vw,3.3rem)] font-medium leading-[1.06] tracking-[-0.02em] text-[#141110] text-balance">
               {content.menu.title}
             </h2>
             <p className="mt-3 max-w-[54ch] text-base leading-[1.6] text-[#413B36] text-pretty">
@@ -108,9 +137,9 @@ export default function MenuSection({
               href="/downloads/essence-carta-editorial.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="press-feedback hover-lift inline-flex min-h-[38px] items-center gap-2 rounded-sm border border-[#161311]/25 bg-[#FAF7F2] px-3.5 py-1.5 text-xs font-semibold text-[#161311] hover:border-[#9A4B2A] hover:text-[#9A4B2A] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-[#9A4B2A]"
+              className="press-feedback hover-lift inline-flex min-h-[38px] items-center gap-2 rounded-sm border border-[#141110]/25 bg-[#FAF7F2] px-3.5 py-1.5 text-xs font-semibold text-[#141110] hover:border-[#7D1E28] hover:text-[#7D1E28] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-[#7D1E28]"
             >
-              <FileText className="h-3.5 w-3.5 text-[#9A4B2A]" aria-hidden="true" />
+              <FileText className="h-3.5 w-3.5 text-[#7D1E28]" aria-hidden="true" />
               <span>{content.menu.downloadPdfCta}</span>
             </a>
 
@@ -131,7 +160,7 @@ export default function MenuSection({
                     aria-label={loc.nativeName}
                     className={`press-feedback min-h-[36px] min-w-[36px] px-2 font-mono text-xs font-medium rounded-sm cursor-pointer ${
                       isActive
-                        ? 'bg-[#161311] text-[#FAF7F2]'
+                        ? 'bg-[#141110] text-[#FAF7F2]'
                         : 'bg-[#FAF7F2] text-[#5C534B] border border-[#DDD3C5]'
                     }`}
                   >
@@ -144,7 +173,7 @@ export default function MenuSection({
         </EditorialReveal>
 
         {/* Interactive Cotton-Paper Menu Folio */}
-        <div className="paper-grain mt-10 rounded-sm border border-[#DDD3C5] bg-[#FAF7F2] shadow-[0_18px_48px_-32px_rgba(22,19,17,0.18)]">
+        <div className="paper-grain mt-10 rounded-sm border border-[#DDD3C5] bg-[#FAF7F2] shadow-[0_18px_48px_-32px_rgba(20,17,16,0.18)]">
           {/* Tab Strip with Arrow-Key Navigation & Critically-Damped Spring Underline */}
           <div
             role="tablist"
@@ -166,17 +195,17 @@ export default function MenuSection({
                   aria-selected={isSelected}
                   onClick={() => selectTab(tabId)}
                   onKeyDown={(e) => handleTabKeyDown(e, idx)}
-                  className={`relative min-h-[48px] px-2.5 sm:px-4 py-3 text-[13px] sm:text-sm font-medium whitespace-nowrap shrink-0 transition-colors duration-150 cursor-pointer focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#9A4B2A] ${
+                  className={`relative min-h-[48px] px-2.5 sm:px-4 py-3 text-[13px] sm:text-sm font-medium whitespace-nowrap shrink-0 transition-colors duration-150 cursor-pointer focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#7D1E28] ${
                     isSelected
-                      ? 'text-[#161311]'
-                      : 'text-[#5C534B] hover:text-[#161311]'
+                      ? 'text-[#141110]'
+                      : 'text-[#5C534B] hover:text-[#141110]'
                   }`}
                 >
                   <span className="inline-flex items-center gap-2">
                     <span
                       aria-hidden="true"
                       className={`font-mono text-[10px] ${
-                        isSelected ? 'text-[#9A4B2A]' : 'text-[#8C8278]'
+                        isSelected ? 'text-[#7D1E28]' : 'text-[#8C8278]'
                       }`}
                     >
                       0{idx + 1}
@@ -188,7 +217,7 @@ export default function MenuSection({
                       layoutId="essence-menu-tab-indicator"
                       transition={ESSENCE_SPRING_TABS}
                       aria-hidden="true"
-                      className="absolute inset-x-0 bottom-0 border-b-[2.5px] border-[#9A4B2A]"
+                      className="absolute inset-x-0 bottom-0 border-b-[2.5px] border-[#7D1E28]"
                     />
                   )}
                 </button>
@@ -218,12 +247,12 @@ export default function MenuSection({
                     : { opacity: 0, x: direction * -10 }
                 }
                 transition={{ duration: 0.2, ease: ESSENCE_EASE_OUT }}
-                className="rounded-sm focus-visible:outline-2 focus-visible:outline-[#9A4B2A] focus-visible:outline-offset-4"
+                className="rounded-sm focus-visible:outline-2 focus-visible:outline-[#7D1E28] focus-visible:outline-offset-4"
               >
                 <div className="mb-6 sm:mb-8 flex items-center gap-3">
                   <span
                     aria-hidden="true"
-                    className="text-[#9A4B2A] text-[10px]"
+                    className="text-[#7D1E28] text-[10px]"
                   >
                     ◆
                   </span>
@@ -241,10 +270,10 @@ export default function MenuSection({
                       >
                         <div className="max-w-2xl">
                           <div className="flex flex-wrap items-baseline justify-between gap-4">
-                            <h3 className="font-serif text-3xl sm:text-4xl font-medium text-[#161311]">
+                            <h3 className="font-serif text-3xl sm:text-4xl font-medium text-[#141110]">
                               {dish.name}
                             </h3>
-                            <span className="font-mono text-2xl font-medium text-[#9A4B2A] tabular-nums whitespace-nowrap lg:hidden">
+                            <span className="font-mono text-2xl font-medium text-[#7D1E28] tabular-nums whitespace-nowrap lg:hidden">
                               {dish.price}
                             </span>
                           </div>
@@ -259,13 +288,13 @@ export default function MenuSection({
                         </div>
 
                         <div className="flex flex-col items-start lg:items-end gap-4 shrink-0">
-                          <span className="hidden lg:block font-mono text-3xl font-medium text-[#9A4B2A] tabular-nums whitespace-nowrap">
+                          <span className="hidden lg:block font-mono text-3xl font-medium text-[#7D1E28] tabular-nums whitespace-nowrap">
                             {dish.price}
                           </span>
                           <button
                             type="button"
                             onClick={() => onOpenReserve(4)}
-                            className="press-feedback inline-flex min-h-[44px] items-center justify-center gap-2 rounded-sm bg-[#161311] px-5 py-2.5 text-sm font-medium text-[#FAF7F2] whitespace-nowrap hover:bg-[#9A4B2A] cursor-pointer focus-visible:outline-2 focus-visible:outline-[#9A4B2A]"
+                            className="press-feedback inline-flex min-h-[44px] items-center justify-center gap-2 rounded-sm bg-[#141110] px-5 py-2.5 text-sm font-medium text-[#FAF7F2] whitespace-nowrap hover:bg-[#7D1E28] cursor-pointer focus-visible:outline-2 focus-visible:outline-[#7D1E28]"
                           >
                             <span>{content.menu.groupCta}</span>
                             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -288,11 +317,11 @@ export default function MenuSection({
                           <div className="flex items-baseline gap-2.5">
                             <span
                               aria-hidden="true"
-                              className="font-mono text-[10.5px] text-[#8C8278] transition-colors [@media(hover:hover)_and_(pointer:fine)]:group-hover:text-[#9A4B2A]"
+                              className="font-mono text-[10.5px] text-[#8C8278] transition-colors [@media(hover:hover)_and_(pointer:fine)]:group-hover:text-[#7D1E28]"
                             >
                               {String(idx + 1).padStart(2, '0')}
                             </span>
-                            <h3 className="font-serif text-[1.35rem] sm:text-[1.45rem] font-semibold text-[#161311] leading-snug">
+                            <h3 className="font-serif text-[1.35rem] sm:text-[1.45rem] font-semibold text-[#141110] leading-snug">
                               {dish.name}
                             </h3>
                           </div>
@@ -302,7 +331,7 @@ export default function MenuSection({
                         </div>
 
                         <div className="shrink-0 text-right pt-1">
-                          <span className="font-mono text-[15px] sm:text-base font-medium text-[#9A4B2A] tabular-nums whitespace-nowrap">
+                          <span className="font-mono text-[15px] sm:text-base font-medium text-[#7D1E28] tabular-nums whitespace-nowrap">
                             {dish.price}
                           </span>
                           {dish.unit && (
@@ -324,48 +353,33 @@ export default function MenuSection({
           </div>
         </div>
 
-        {/* Asymmetric Culinary Photography Diptych */}
-        <div className="mt-12 grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8 items-start">
-          <figure className="group md:col-span-7 flex flex-col">
-            <ImageCurtain className="relative aspect-[16/11] w-full overflow-hidden rounded-sm border border-[#DDD3C5] bg-[#EAE0D2]">
-              <Image
-                src={tartareImg}
-                alt="Tártaro sem cerimónias — hand-cut beef tartare with parmesan and toasted brioche"
-                fill
-                sizes="(max-width: 768px) 100vw, 58vw"
-                referrerPolicy="no-referrer"
-                className="hover-zoom-img object-cover object-center"
-              />
-            </ImageCurtain>
-            <figcaption className="mt-3 flex items-center justify-between gap-2 font-mono text-xs text-[#5C534B]">
-              <span>{content.menu.photoTartareCaption}</span>
-              <span aria-hidden="true" className="text-[#9A4B2A]">
-                01
-              </span>
-            </figcaption>
-          </figure>
-
-          <figure className="group md:col-span-5 md:mt-10 flex flex-col">
-            <ImageCurtain
-              delay={0.08}
-              className="relative aspect-[4/3] w-full overflow-hidden rounded-sm border border-[#DDD3C5] bg-[#EAE0D2]"
+        {/* 4-Dish Real Photography Gallery (native 3:4 portrait aspect ratio) */}
+        <div className="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 items-start">
+          {dishGallery.map((item, idx) => (
+            <figure
+              key={item.index}
+              className={`group flex flex-col ${idx % 2 === 1 ? 'lg:mt-8' : ''}`}
             >
-              <Image
-                src={steakImg}
-                alt="Fraldinha na brasa — grilled flank steak with roasted-garlic chimichurri and blistered cherry tomatoes"
-                fill
-                sizes="(max-width: 768px) 100vw, 42vw"
-                referrerPolicy="no-referrer"
-                className="hover-zoom-img object-cover object-center"
-              />
-            </ImageCurtain>
-            <figcaption className="mt-3 flex items-center justify-between gap-2 font-mono text-xs text-[#5C534B]">
-              <span>{content.menu.photoSteakCaption}</span>
-              <span aria-hidden="true" className="text-[#9A4B2A]">
-                02
-              </span>
-            </figcaption>
-          </figure>
+              <ImageCurtain
+                delay={idx * 0.05}
+                className="relative aspect-[3/4] w-full overflow-hidden rounded-sm border border-[#DDD3C5] bg-[#EAE0D2]"
+              >
+                <Image
+                  src={item.src}
+                  alt={item.alt}
+                  fill
+                  sizes="(max-width: 1024px) 50vw, 25vw"
+                  className="hover-zoom-img object-cover object-center"
+                />
+              </ImageCurtain>
+              <figcaption className="mt-3 flex items-start justify-between gap-2 font-mono text-[11px] leading-snug text-[#5C534B]">
+                <span>{item.caption}</span>
+                <span aria-hidden="true" className="text-[#7D1E28] shrink-0">
+                  {item.index}
+                </span>
+              </figcaption>
+            </figure>
+          ))}
         </div>
       </div>
     </section>

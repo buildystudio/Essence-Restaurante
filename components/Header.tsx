@@ -53,22 +53,22 @@ export default function Header({
     <header
       className={`sticky top-0 z-40 transition-[background-color,border-color,box-shadow] duration-200 border-b ${
         scrolled
-          ? 'bg-[#F5EFE6]/88 backdrop-blur-lg border-[#DDD3C5] shadow-[0_8px_30px_-18px_rgba(22,19,17,0.22)]'
+          ? 'bg-[#F5EFE6]/88 backdrop-blur-lg border-[#DDD3C5] shadow-[0_8px_30px_-18px_rgba(20,17,16,0.22)]'
           : 'bg-[#F5EFE6]/95 backdrop-blur-sm border-[#E6DDD0]'
       }`}
     >
       <div className="mx-auto flex h-16 lg:h-[72px] max-w-[1240px] items-center justify-between gap-4 lg:gap-8 px-4 sm:px-6 lg:px-8">
-        {/* Zone 1: Brand Wordmark with subtle copper diamond flourish */}
+        {/* Zone 1: Brand Wordmark with velvet diamond flourish */}
         <a
           href="#topo"
-          className="group flex flex-col leading-none whitespace-nowrap shrink-0 rounded-sm focus-visible:outline-2 focus-visible:outline-[#9A4B2A] focus-visible:outline-offset-4"
+          className="group flex flex-col leading-none whitespace-nowrap shrink-0 rounded-sm focus-visible:outline-2 focus-visible:outline-[#7D1E28] focus-visible:outline-offset-4"
         >
-          <span className="font-serif text-[1.45rem] lg:text-[1.68rem] font-semibold tracking-[0.18em] text-[#161311] transition-colors duration-150 group-hover:text-[#9A4B2A]">
+          <span className="font-serif text-[1.45rem] lg:text-[1.68rem] font-semibold tracking-[0.18em] text-[#141110] transition-colors duration-150 group-hover:text-[#7D1E28]">
             ESSENCE
           </span>
           <span className="mt-1 flex items-center gap-1.5 font-mono text-[9.5px] font-medium tracking-[0.22em] text-[#5C534B] uppercase">
             <span>Restaurante</span>
-            <span aria-hidden="true" className="text-[#9A4B2A] text-[8px]">
+            <span aria-hidden="true" className="text-[#7D1E28] text-[8px]">
               ◆
             </span>
             <span>Lisboa</span>
@@ -84,7 +84,7 @@ export default function Header({
             <a
               key={item.href}
               href={item.href}
-              className="relative py-1.5 whitespace-nowrap shrink-0 transition-colors duration-150 hover:text-[#161311] after:absolute after:bottom-0 after:left-0 after:h-[1.5px] after:w-full after:origin-left after:scale-x-0 after:bg-[#9A4B2A] after:transition-transform after:duration-200 hover:after:scale-x-100 rounded-sm focus-visible:outline-2 focus-visible:outline-[#9A4B2A] focus-visible:outline-offset-4"
+              className="relative py-1.5 whitespace-nowrap shrink-0 transition-colors duration-150 hover:text-[#141110] after:absolute after:bottom-0 after:left-0 after:h-[1.5px] after:w-full after:origin-left after:scale-x-0 after:bg-[#7D1E28] after:transition-transform after:duration-200 hover:after:scale-x-100 rounded-sm focus-visible:outline-2 focus-visible:outline-[#7D1E28] focus-visible:outline-offset-4"
             >
               {item.label}
             </a>
@@ -108,10 +108,10 @@ export default function Header({
                   onClick={() => onLocaleChange(loc.code)}
                   aria-pressed={isActive}
                   aria-label={loc.nativeName}
-                  className={`relative px-2.5 py-1 rounded-full transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#9A4B2A] ${
+                  className={`relative px-2.5 py-1 rounded-full transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#7D1E28] ${
                     isActive
                       ? 'text-[#FAF7F2]'
-                      : 'text-[#5C534B] hover:text-[#161311]'
+                      : 'text-[#5C534B] hover:text-[#141110]'
                   }`}
                 >
                   {isActive && (
@@ -119,7 +119,7 @@ export default function Header({
                       layoutId="header-lang-pill"
                       transition={ESSENCE_SPRING_TABS}
                       aria-hidden="true"
-                      className="absolute inset-0 rounded-full bg-[#161311]"
+                      className="absolute inset-0 rounded-full bg-[#141110]"
                     />
                   )}
                   <span className="relative z-10">{loc.label}</span>
@@ -131,7 +131,7 @@ export default function Header({
           <button
             type="button"
             onClick={onOpenReserve}
-            className="press-feedback inline-flex min-h-[40px] items-center justify-center rounded-sm bg-[#161311] px-4 sm:px-5 py-2 text-xs sm:text-[13px] font-medium tracking-[0.02em] text-[#FAF7F2] whitespace-nowrap shrink-0 hover:bg-[#9A4B2A] cursor-pointer focus-visible:outline-2 focus-visible:outline-[#9A4B2A] focus-visible:outline-offset-2"
+            className="press-feedback inline-flex min-h-[40px] items-center justify-center rounded-sm bg-[#141110] px-4 sm:px-5 py-2 text-xs sm:text-[13px] font-medium tracking-[0.02em] text-[#FAF7F2] whitespace-nowrap shrink-0 hover:bg-[#7D1E28] cursor-pointer focus-visible:outline-2 focus-visible:outline-[#7D1E28] focus-visible:outline-offset-2"
           >
             {content.nav.reserve}
           </button>
@@ -144,7 +144,7 @@ export default function Header({
             aria-label={
               mobileOpen ? content.nav.closeMenuLabel : content.nav.openMenuLabel
             }
-            className="press-feedback inline-flex lg:hidden h-10 w-10 items-center justify-center rounded-sm border border-[#DDD3C5] bg-[#FAF7F2] text-[#161311] hover:bg-[#EAE0D2] cursor-pointer focus-visible:outline-2 focus-visible:outline-[#9A4B2A]"
+            className="press-feedback inline-flex lg:hidden h-10 w-10 items-center justify-center rounded-sm border border-[#DDD3C5] bg-[#FAF7F2] text-[#141110] hover:bg-[#EAE0D2] cursor-pointer focus-visible:outline-2 focus-visible:outline-[#7D1E28]"
           >
             {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -170,7 +170,7 @@ export default function Header({
                   key={item.href}
                   href={item.href}
                   onClick={handleMobileNavClick}
-                  className="flex items-center justify-between py-3.5 font-serif text-xl font-medium text-[#161311] hover:text-[#9A4B2A] transition-colors"
+                  className="flex items-center justify-between py-3.5 font-serif text-xl font-medium text-[#141110] hover:text-[#7D1E28] transition-colors"
                 >
                   <span>{item.label}</span>
                   <span
@@ -200,8 +200,8 @@ export default function Header({
                       aria-label={loc.nativeName}
                       className={`press-feedback min-h-[40px] min-w-[42px] px-2.5 font-mono text-xs font-medium rounded-sm cursor-pointer ${
                         isActive
-                          ? 'bg-[#161311] text-[#FAF7F2]'
-                          : 'bg-[#FAF7F2] text-[#5C534B] border border-[#DDD3C5] hover:text-[#161311]'
+                          ? 'bg-[#141110] text-[#FAF7F2]'
+                          : 'bg-[#FAF7F2] text-[#5C534B] border border-[#DDD3C5] hover:text-[#141110]'
                       }`}
                     >
                       {loc.label}

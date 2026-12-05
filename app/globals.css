@@ -9,15 +9,16 @@
   --color-linen: #FAF7F2;
   --color-sand: #EAE0D2;
   --color-hairline: #DDD3C5;
-  --color-obsidian: #161311;
-  --color-espresso: #211C19;
-  --color-ink: #161311;
+  --color-obsidian: #141110;
+  --color-espresso: #1F1918;
+  --color-ink: #141110;
   --color-ink-secondary: #413B36;
   --color-ink-muted: #5C534B;
-  --color-copper: #9A4B2A;
-  --color-copper-hover: #833D20;
-  --color-copper-glow: #D9916B;
-  --color-olive: #4E5944;
+  --color-velvet: #7D1E28;
+  --color-velvet-hover: #63151D;
+  --color-velvet-soft: #E38A92;
+  --color-brass: #8B6425;
+  --color-brass-glow: #E4BE74;
 }
 
 :root {
@@ -124,7 +125,7 @@ a,
 
 @keyframes slowKenBurns {
   from {
-    transform: scale(1.045);
+    transform: scale(1.04);
   }
   to {
     transform: scale(1);
@@ -146,7 +147,7 @@ a,
     animation: heroRuleExpand 620ms var(--ease-in-out) 90ms both;
   }
   .hero-photo-settle {
-    animation: slowKenBurns 1.3s var(--ease-out) both;
+    animation: slowKenBurns 1.2s var(--ease-out) both;
   }
 }
 

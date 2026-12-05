@@ -77,7 +77,9 @@ export interface LocaleContent {
     groupCta: string;
     groupNote: string;
     photoTartareCaption: string;
-    photoSteakCaption: string;
+    photoMoquecaCaption: string;
+    photoPatoCaption: string;
+    photoRobaloCaption: string;
     dietaryNote: string;
   };
   events: {
@@ -229,7 +231,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
         'Com uma sala acolhedora de 70 m² e uma esplanada soalheira com 50 lugares, recebemos quem vem almoçar sem pressa, partilhar petiscos ao fim da tarde ou celebrar um jantar longo com a família e a equipa.',
       signatureNames: 'Creusa Pinheiro & Filipe Paiva',
       signatureRoles: 'Fundadora & Chef de Cozinha · Desde 2025',
-      interiorCaption: 'Sala interior (35 lugares) · Luz quente, serviço próximo',
+      interiorCaption: 'Garrafeira & luz quente · Seleção de vinhos portugueses',
       atelierTag: 'Canva Atelier · Edição Impressa',
       atelierLinkLabel: 'Abrir Carta (PDF)',
     },
@@ -452,8 +454,10 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       },
       groupCta: 'Reservar Mesa para Grupo',
       groupNote: 'Quer preparar um menu de partilha personalizado? Fale connosco no WhatsApp.',
-      photoTartareCaption: 'Tártaro sem cerimónias · Cortado à faca com brioche tostado',
-      photoSteakCaption: 'Fraldinha na brasa · Chimichurri de alho assado e tomate cherry',
+      photoTartareCaption: 'Tártaro sem cerimónias · Brioche tostado e parmesão',
+      photoMoquecaCaption: 'Moqueca sem vergonha · Corvina e camarão em leite de coco',
+      photoPatoCaption: 'Pato confitado · Arroz cremoso de cogumelos e queijo da ilha',
+      photoRobaloCaption: 'Robalo sem pudor · Puré vibrante e legumes salteados',
       dietaryNote: 'IVA incluído à taxa legal em vigor. Informe a nossa equipa sobre alergénios.',
     },
     events: {
@@ -469,7 +473,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       statTotalLabel: 'Capacidade total (Buyout)',
       ctaWhatsApp: 'Pedir Proposta via WhatsApp',
       secondaryNote: 'Resposta direta pela equipa de gestão · Sem intermediários',
-      photoCaption: 'Ambiente descontraído à noite · Vinhos portugueses e pratos de partilha',
+      photoCaption: 'Petiscos de assinatura & cocktails · Cortinas de veludo na sala',
     },
     reviews: {
       kicker: 'Na Imprensa & À Mesa',
@@ -622,7 +626,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
         'Between our intimate 70 m² dining room and a 50-seat outdoor esplanada, we welcome unhurried lunches, lively sharing plates at dusk, and long celebratory dinners with friends or colleagues.',
       signatureNames: 'Creusa Pinheiro & Filipe Paiva',
       signatureRoles: 'Founder & Head Chef · Since 2025',
-      interiorCaption: 'Intimate dining room (35 seats) · Warm light, personal service',
+      interiorCaption: 'Wine rack & warm brass light · Curated Portuguese bottles',
       atelierTag: 'Canva Atelier · Print Edition',
       atelierLinkLabel: 'Open Menu (PDF)',
     },
@@ -845,8 +849,10 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       },
       groupCta: 'Book a Group Table',
       groupNote: 'Planning a bespoke sharing menu for your table? Reach us directly on WhatsApp.',
-      photoTartareCaption: 'Tártaro sem cerimónias · Hand-cut beef with toasted brioche',
-      photoSteakCaption: 'Fraldinha na brasa · Roasted-garlic chimichurri & blistered tomatoes',
+      photoTartareCaption: 'Tártaro sem cerimónias · Toasted brioche & aged parmesan',
+      photoMoquecaCaption: 'Moqueca sem vergonha · Corvina & prawns in coconut-lime sauce',
+      photoPatoCaption: 'Pato confitado · Creamy mushroom risotto & Azores island cheese',
+      photoRobaloCaption: 'Robalo sem pudor · Crispy sea bass, purée & charred greens',
       dietaryNote: 'All prices include VAT. Please inform our team of any food allergies.',
     },
     events: {
@@ -862,7 +868,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       statTotalLabel: 'Full-venue buyout capacity',
       ctaWhatsApp: 'Request Proposal via WhatsApp',
       secondaryNote: 'Direct response from our management team · No middlemen',
-      photoCaption: 'Evening conviviality · Portuguese wines and curated sharing menus',
+      photoCaption: 'Signature sharing bites & cocktails · Velvet-curtained dining room',
     },
     reviews: {
       kicker: 'Press & Guest Voices',
@@ -1015,7 +1021,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
         'Con un acogedor salón de 70 m² y una amplia terraza de 50 plazas, recibimos tanto almuerzos relajados como cenas vibrantes para compartir con amigos o compañeros.',
       signatureNames: 'Creusa Pinheiro & Filipe Paiva',
       signatureRoles: 'Fundadora y Chef · Desde 2025',
-      interiorCaption: 'Salón interior (35 plazas) · Luz cálida y trato personal',
+      interiorCaption: 'Bodega y luz cálida · Selección de vinos portugueses',
       atelierTag: 'Canva Atelier · Edición Impresa',
       atelierLinkLabel: 'Abrir Carta (PDF)',
     },
@@ -1238,8 +1244,10 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       },
       groupCta: 'Reservar para Grupo',
       groupNote: '¿Buscas un menú de grupo a medida? Escríbenos directamente por WhatsApp.',
-      photoTartareCaption: 'Tártaro sem cerimónias · Cortado a cuchillo con brioche tostado',
-      photoSteakCaption: 'Fraldinha na brasa · Chimichurri de ajo asado y cherrys',
+      photoTartareCaption: 'Tártaro sem cerimónias · Brioche tostado y parmesano',
+      photoMoquecaCaption: 'Moqueca sem vergonha · Corvina y langostinos en leche de coco',
+      photoPatoCaption: 'Pato confitado · Arroz cremoso de setas y queso de las Azores',
+      photoRobaloCaption: 'Robalo sem pudor · Lubina crujiente y puré de temporada',
       dietaryNote: 'IVA incluido. Consulta con nuestro equipo sobre alérgenos.',
     },
     events: {
@@ -1255,7 +1263,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       statTotalLabel: 'Aforo completo (Exclusiva)',
       ctaWhatsApp: 'Solicitar Propuesta por WhatsApp',
       secondaryNote: 'Trato directo con dirección · Sin intermediarios',
-      photoCaption: 'Noches con alma · Vinos portugueses y platos para compartir',
+      photoCaption: 'Tapas de autor y cócteles · Ambiente íntimo tras cortinas burdeos',
     },
     reviews: {
       kicker: 'Prensa y Opiniones',
@@ -1408,7 +1416,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
         'Entre notre salle intime de 70 m² et une vaste terrasse ensoleillée de 50 places, nous accueillons aussi bien un déjeuner détendu qu’un long dîner à partager entre amis ou entre collègues.',
       signatureNames: 'Creusa Pinheiro & Filipe Paiva',
       signatureRoles: 'Fondatrice & Chef de Cuisine · Depuis 2025',
-      interiorCaption: 'Salle intérieure (35 couverts) · Lumière douce et service attentif',
+      interiorCaption: 'Cave en laiton & lumière dorée · Sélection de vins portugais',
       atelierTag: 'Canva Atelier · Édition Imprimée',
       atelierLinkLabel: 'Ouvrir la Carte (PDF)',
     },
@@ -1631,8 +1639,10 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       },
       groupCta: 'Réserver pour un Groupe',
       groupNote: 'Envie d’un menu de partage sur mesure ? Écrivez-nous directement sur WhatsApp.',
-      photoTartareCaption: 'Tártaro sem cerimónias · Coupé au couteau et brioche dorée',
-      photoSteakCaption: 'Fraldinha na brasa · Chimichurri à l’ail rôti et tomates cerises',
+      photoTartareCaption: 'Tártaro sem cerimónias · Brioche dorée et parmesan affiné',
+      photoMoquecaCaption: 'Moqueca sem vergonha · Maigre et crevettes au lait de coco',
+      photoPatoCaption: 'Pato confitado · Risotto crémeux aux champignons & fromage des Açores',
+      photoRobaloCaption: 'Robalo sem pudor · Bar croustillant et purée de saison',
       dietaryNote: 'TVA incluse. Merci d’informer notre équipe en cas d’allergies.',
     },
     events: {
@@ -1648,7 +1658,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       statTotalLabel: 'Capacité privatisation totale',
       ctaWhatsApp: 'Demander un Devis via WhatsApp',
       secondaryNote: 'Réponse directe par la direction · Sans intermédiaire',
-      photoCaption: 'Soirées conviviales · Vins portugais et grandes tablées',
+      photoCaption: 'Bouchées signature & cocktails · Rideaux de velours bordeaux',
     },
     reviews: {
       kicker: 'Presse & Avis Clients',
@@ -1801,7 +1811,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
         'In unserem gemütlichen 70 m² Gastraum und auf der großen Terrasse mit 50 Plätzen empfangen wir entspannte Mittagspausen ebenso herzlich wie lange Abende mit Sharing-Tellern, Wein und guten Gesprächen.',
       signatureNames: 'Creusa Pinheiro & Filipe Paiva',
       signatureRoles: 'Inhaberin & Küchenchef · Seit 2025',
-      interiorCaption: 'Gastraum (35 Plätze) · Warmes Licht, nahbarer Service',
+      interiorCaption: 'Messing-Weinregal & warmes Licht · Portugiesische Winzerauswahl',
       atelierTag: 'Canva Atelier · Print-Edition',
       atelierLinkLabel: 'Karte als PDF öffnen',
     },
@@ -2024,8 +2034,10 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       },
       groupCta: 'Tisch für Gruppe anfragen',
       groupNote: 'Individuelles Sharing-Menü gewünscht? Schreiben Sie uns direkt per WhatsApp.',
-      photoTartareCaption: 'Tártaro sem cerimónias · Handgeschnitten mit geröstetem Brioche',
-      photoSteakCaption: 'Fraldinha na brasa · Geröstetes Knoblauch-Chimichurri & Kirschtomaten',
+      photoTartareCaption: 'Tártaro sem cerimónias · Geröstetes Brioche & gereifter Parmesan',
+      photoMoquecaCaption: 'Moqueca sem vergonha · Adlerfisch & Garnelen in Kokos-Limetten-Sauce',
+      photoPatoCaption: 'Pato confitado · Cremiges Pilzrisotto & Azoren-Käse',
+      photoRobaloCaption: 'Robalo sem pudor · Knuspriger Wolfsbarsch & Saisonpüree',
       dietaryNote: 'Alle Preise inkl. gesetzlicher MwSt. Bitte informieren Sie uns über Allergene.',
     },
     events: {
@@ -2041,7 +2053,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       statTotalLabel: 'Gesamtkapazität (Buyout)',
       ctaWhatsApp: 'Unverbindlich per WhatsApp anfragen',
       secondaryNote: 'Direkter Kontakt zur Geschäftsführung · Ohne Vermittler',
-      photoCaption: 'Abendstimmung · Portugiesische Weine und gesellige Sharing-Menüs',
+      photoCaption: 'Signature-Petiscos & Cocktails · Samtvorhänge im Gastraum',
     },
     reviews: {
       kicker: 'Presse & Gästestimmen',

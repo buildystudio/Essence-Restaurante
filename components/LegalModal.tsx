@@ -87,7 +87,7 @@ export default function LegalModal({
                   type="button"
                   onClick={onClose}
                   aria-label={closeLabel}
-                  className="press-feedback inline-flex h-10 w-10 items-center justify-center rounded-sm border border-[#DDD3C5] bg-[#FAF7F2] text-[#161311] hover:bg-[#EAE0D2] cursor-pointer shrink-0 focus-visible:outline-2 focus-visible:outline-[#9A4B2A]"
+                  className="press-feedback inline-flex h-10 w-10 items-center justify-center rounded-sm border border-[#DDD3C5] bg-[#FAF7F2] text-[#141110] hover:bg-[#EAE0D2] cursor-pointer shrink-0 focus-visible:outline-2 focus-visible:outline-[#7D1E28]"
                 >
                   <X className="h-4 w-4" aria-hidden="true" />
                 </button>

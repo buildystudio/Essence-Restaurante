@@ -9,7 +9,7 @@ import {
   useTransform,
 } from 'motion/react';
 import { ArrowDownRight } from 'lucide-react';
-import heroBistroImg from '@/src/assets/images/hero_bistro_table_1796409575316.jpg';
+import heroReservadoImg from '@/src/assets/images/essence-hero-reservado.jpg';
 import { LocaleContent } from '@/lib/essence-content';
 import { EditorialReveal } from './MotionPrimitives';
 
@@ -29,7 +29,7 @@ export default function HeroAndTrust({
     target: heroRef,
     offset: ['start start', 'end start'],
   });
-  const bgTranslateY = useTransform(scrollYProgress, [0, 1], ['0%', '12%']);
+  const bgTranslateY = useTransform(scrollYProgress, [0, 1], ['0%', '8%']);
 
   const trustItems = [
     {
@@ -54,51 +54,51 @@ export default function HeroAndTrust({
     },
   ];
 
-  // Vary entrance slightly by column importance instead of uniform metronome
   const trustDelays = [0, 0.05, 0.09, 0.12];
 
   return (
     <div id="topo">
-      {/* Full-bleed Atmospheric Editorial Hero — LCP rendered without JS opacity block */}
+      {/* Velvet Burgundy & Obsidian Split Editorial Hero — showcases real 3:4 restaurant scene cleanly */}
       <section
         ref={heroRef}
-        className="relative flex min-h-[84svh] lg:min-h-[88svh] max-h-[920px] w-full flex-col justify-between overflow-hidden bg-[#161311]"
+        className="relative isolate flex min-h-[84svh] lg:min-h-[86svh] w-full flex-col justify-between overflow-hidden bg-[#141110]"
       >
-        <motion.div
-          style={shouldReduceMotion ? undefined : { y: bgTranslateY, scale: 1.07 }}
-          className="absolute inset-0 will-change-transform"
-        >
+        {/* Subtle Velvet Burgundy ambient radial lighting */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-24 -left-24 h-[520px] w-[520px] rounded-full opacity-35"
+          style={{
+            background:
+              'radial-gradient(circle, rgba(125,30,40,0.52) 0%, rgba(20,17,16,0) 70%)',
+          }}
+        />
+
+        {/* Mobile Full-Bleed Atmospheric Backdrop */}
+        <div className="absolute inset-0 lg:hidden">
           <Image
-            src={heroBistroImg}
-            alt="Essence Restaurante Lisbon — beef tartare, garlic prawns, and Portuguese wine on a warm oak bistro table"
+            src={heroReservadoImg}
+            alt="Essence Restaurante Lisbon — velvet curtains, vertical ESSENCE sign, wine glasses, and RESERVADO table"
             fill
             priority
             sizes="100vw"
-            referrerPolicy="no-referrer"
             className="hero-photo-settle object-cover object-center"
           />
-        </motion.div>
-
-        {/* Measured Layered Editorial Scrim for WCAG AA Contrast */}
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-t from-[#161311]/95 via-[#161311]/55 to-[#161311]/35"
-        />
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-r from-[#161311]/65 via-[#161311]/20 to-transparent"
-        />
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-gradient-to-t from-[#141110]/95 via-[#141110]/62 to-[#141110]/45"
+          />
+        </div>
 
         {/* Top Architectural Metadata Bar */}
         <div className="relative z-10 mx-auto w-full max-w-[1240px] px-4 sm:px-6 lg:px-8 pt-6 sm:pt-8">
-          <div className="hero-reveal-1 flex flex-wrap items-center justify-between gap-3 border-b border-[#FAF7F2]/18 pb-4">
+          <div className="hero-reveal-1 flex flex-wrap items-center justify-between gap-3 border-b border-[#FAF7F2]/16 pb-4">
             <p className="font-mono text-[11px] sm:text-xs font-medium tracking-[0.16em] uppercase text-[#EAE0D2]">
               {content.hero.locationLine}
             </p>
-            <div className="hidden sm:inline-flex items-center gap-2 rounded-full border border-[#FAF7F2]/20 bg-[#161311]/45 px-3 py-1 backdrop-blur-sm">
+            <div className="hidden sm:inline-flex items-center gap-2 rounded-full border border-[#FAF7F2]/20 bg-[#141110]/55 px-3 py-1 backdrop-blur-sm">
               <span
                 aria-hidden="true"
-                className="h-1.5 w-1.5 rounded-full bg-[#D9916B]"
+                className="h-1.5 w-1.5 rounded-full bg-[#E4BE74]"
               />
               <span className="font-mono text-[11px] tracking-[0.12em] uppercase text-[#EAE0D2] tabular-nums">
                 {content.hero.hoursPill}
@@ -107,40 +107,41 @@ export default function HeroAndTrust({
           </div>
         </div>
 
-        {/* Bottom Editorial Composition */}
-        <div className="relative z-10 mx-auto w-full max-w-[1240px] px-4 sm:px-6 lg:px-8 pb-12 sm:pb-16 lg:pb-20 pt-16">
-          <div className="max-w-4xl">
-            <div className="hero-reveal-1 flex items-center gap-3">
-              <span
-                aria-hidden="true"
-                className="hero-rule-anim h-[1px] w-10 bg-[#D9916B]"
-              />
-              <span className="font-serif text-base sm:text-lg italic tracking-[0.03em] text-[#E6BEA6]">
-                Essence Restaurante · Parque das Nações
-              </span>
-            </div>
+        {/* Main Split Editorial Composition */}
+        <div className="relative z-10 mx-auto w-full max-w-[1240px] px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14 my-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-10 lg:gap-12">
+            {/* Left: Monumental Typography & Actions */}
+            <div className="lg:col-span-7 pt-20 sm:pt-24 lg:pt-0">
+              <div className="hero-reveal-1 flex items-center gap-3">
+                <span
+                  aria-hidden="true"
+                  className="hero-rule-anim h-[1px] w-10 bg-[#E4BE74]"
+                />
+                <span className="font-serif text-base sm:text-lg italic tracking-[0.03em] text-[#E4BE74]">
+                  Essence Restaurante · Parque das Nações
+                </span>
+              </div>
 
-            <h1 className="hero-reveal-2 mt-4 font-serif text-[clamp(2.65rem,5.7vw,5.05rem)] font-medium leading-[0.98] tracking-[-0.025em] text-[#FAF7F2] text-balance">
-              {content.hero.headline}
-            </h1>
+              <h1 className="hero-reveal-2 mt-4 font-serif text-[clamp(2.65rem,5.4vw,4.95rem)] font-medium leading-[0.98] tracking-[-0.025em] text-[#FAF7F2] text-balance">
+                {content.hero.headline}
+              </h1>
 
-            <div className="hero-reveal-3 mt-6 flex flex-col lg:flex-row lg:items-end lg:justify-between gap-7">
-              <p className="max-w-[54ch] text-base sm:text-[1.08rem] leading-[1.6] text-[#EAE0D2] text-pretty">
+              <p className="hero-reveal-3 mt-6 max-w-[52ch] text-base sm:text-[1.08rem] leading-[1.6] text-[#EAE0D2] text-pretty">
                 {content.hero.subheadline}
               </p>
 
-              <div className="flex flex-wrap items-center gap-3.5 shrink-0">
+              <div className="hero-reveal-3 mt-8 flex flex-wrap items-center gap-3.5">
                 <button
                   type="button"
                   onClick={onOpenReserve}
-                  className="press-feedback inline-flex min-h-[48px] items-center justify-center rounded-sm bg-[#FAF7F2] px-7 py-3 text-sm font-semibold text-[#161311] whitespace-nowrap hover:bg-[#9A4B2A] hover:text-[#FAF7F2] cursor-pointer focus-visible:outline-2 focus-visible:outline-[#FAF7F2] focus-visible:outline-offset-2"
+                  className="press-feedback inline-flex min-h-[48px] items-center justify-center rounded-sm bg-[#FAF7F2] px-7 py-3 text-sm font-semibold text-[#141110] whitespace-nowrap hover:bg-[#7D1E28] hover:text-[#FAF7F2] cursor-pointer focus-visible:outline-2 focus-visible:outline-[#FAF7F2] focus-visible:outline-offset-2"
                 >
                   {content.hero.ctaPrimary}
                 </button>
 
                 <a
                   href="#carta"
-                  className="press-feedback group inline-flex min-h-[48px] items-center justify-center gap-2 rounded-sm border border-[#FAF7F2]/50 bg-[#161311]/40 px-6 py-3 text-sm font-medium text-[#FAF7F2] whitespace-nowrap backdrop-blur-sm hover:border-[#FAF7F2] hover:bg-[#FAF7F2]/15 focus-visible:outline-2 focus-visible:outline-[#FAF7F2] focus-visible:outline-offset-2"
+                  className="press-feedback group inline-flex min-h-[48px] items-center justify-center gap-2 rounded-sm border border-[#FAF7F2]/45 bg-[#141110]/45 px-6 py-3 text-sm font-medium text-[#FAF7F2] whitespace-nowrap backdrop-blur-sm hover:border-[#E4BE74] hover:bg-[#FAF7F2]/10 focus-visible:outline-2 focus-visible:outline-[#FAF7F2] focus-visible:outline-offset-2"
                 >
                   <span>{content.hero.ctaSecondary}</span>
                   <ArrowDownRight
@@ -148,6 +149,29 @@ export default function HeroAndTrust({
                     aria-hidden="true"
                   />
                 </a>
+              </div>
+            </div>
+
+            {/* Right: Desktop 3:4 Portrait Stage preserving ESSENCE Neon Sign & RESERVADO Table */}
+            <div className="hidden lg:block lg:col-span-5">
+              <div className="relative aspect-[3/4] w-full max-w-[440px] ml-auto overflow-hidden rounded-sm border border-[#E4BE74]/25 bg-[#1F1918] shadow-2xl">
+                <motion.div
+                  style={shouldReduceMotion ? undefined : { y: bgTranslateY, scale: 1.04 }}
+                  className="relative h-full w-full will-change-transform"
+                >
+                  <Image
+                    src={heroReservadoImg}
+                    alt="Essence Restaurante Lisbon — velvet curtains, vertical ESSENCE neon sign, wine glasses, and RESERVADO table"
+                    fill
+                    priority
+                    sizes="(max-width: 1280px) 40vw, 440px"
+                    className="hero-photo-settle object-cover object-center"
+                  />
+                </motion.div>
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#141110]/35 via-transparent to-transparent"
+                />
               </div>
             </div>
           </div>
@@ -171,12 +195,12 @@ export default function HeroAndTrust({
                 }`}
               >
                 <div className="flex items-baseline justify-between gap-2">
-                  <p className="font-serif text-[1.08rem] sm:text-[1.28rem] font-semibold leading-snug text-[#161311] tabular-nums">
+                  <p className="font-serif text-[1.08rem] sm:text-[1.28rem] font-semibold leading-snug text-[#141110] tabular-nums">
                     {item.value}
                   </p>
                   <span
                     aria-hidden="true"
-                    className="font-mono text-[10px] tracking-[0.14em] text-[#9A4B2A]"
+                    className="font-mono text-[10px] tracking-[0.14em] text-[#7D1E28]"
                   >
                     {item.index}
                   </span>

@@ -149,7 +149,7 @@ export default function ReservationModal({
                   type="button"
                   onClick={onClose}
                   aria-label={content.modal.closeLabel}
-                  className="press-feedback inline-flex h-10 w-10 items-center justify-center rounded-sm border border-[#DDD3C5] bg-[#FAF7F2] text-[#161311] hover:bg-[#EAE0D2] cursor-pointer shrink-0 focus-visible:outline-2 focus-visible:outline-[#9A4B2A]"
+                  className="press-feedback inline-flex h-10 w-10 items-center justify-center rounded-sm border border-[#DDD3C5] bg-[#FAF7F2] text-[#141110] hover:bg-[#EAE0D2] cursor-pointer shrink-0 focus-visible:outline-2 focus-visible:outline-[#7D1E28]"
                 >
                   <X className="h-4 w-4" aria-hidden="true" />
                 </button>
@@ -167,7 +167,7 @@ export default function ReservationModal({
                   href={RESTAURANT_LINKS.umai}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="press-feedback mt-3.5 inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-sm bg-[#161311] px-5 py-2.5 text-sm font-semibold text-[#FAF7F2] whitespace-nowrap hover:bg-[#9A4B2A] focus-visible:outline-2 focus-visible:outline-[#9A4B2A]"
+                  className="press-feedback mt-3.5 inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-sm bg-[#141110] px-5 py-2.5 text-sm font-semibold text-[#FAF7F2] whitespace-nowrap hover:bg-[#7D1E28] focus-visible:outline-2 focus-visible:outline-[#7D1E28]"
                 >
                   <span>{content.modal.umaiCta}</span>
                   <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -194,7 +194,7 @@ export default function ReservationModal({
                   <div className="mt-4 space-y-3.5">
                     <div className="flex items-start gap-2.5 rounded-sm border border-[#DDD3C5] bg-[#F5EFE6] p-3.5">
                       <CheckCircle2
-                        className="h-5 w-5 text-[#9A4B2A] shrink-0 mt-0.5"
+                        className="h-5 w-5 text-[#7D1E28] shrink-0 mt-0.5"
                         aria-hidden="true"
                       />
                       <div className="min-w-0">
@@ -215,7 +215,7 @@ export default function ReservationModal({
                         href={whatsappUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="press-feedback inline-flex min-h-[44px] flex-1 items-center justify-center gap-2 rounded-sm bg-[#9A4B2A] px-5 py-2.5 text-sm font-semibold text-[#FAF7F2] whitespace-nowrap hover:bg-[#833D20] focus-visible:outline-2 focus-visible:outline-[#9A4B2A]"
+                        className="press-feedback inline-flex min-h-[44px] flex-1 items-center justify-center gap-2 rounded-sm bg-[#7D1E28] px-5 py-2.5 text-sm font-semibold text-[#FAF7F2] whitespace-nowrap hover:bg-[#63151D] focus-visible:outline-2 focus-visible:outline-[#7D1E28]"
                       >
                         <MessageCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
                         <span>{content.modal.openWhatsAppCta}</span>
@@ -238,7 +238,7 @@ export default function ReservationModal({
                           htmlFor="res-date"
                           className="flex items-center gap-1.5 text-xs font-medium text-[#413B36]"
                         >
-                          <Calendar className="h-3.5 w-3.5 text-[#9A4B2A]" aria-hidden="true" />
+                          <Calendar className="h-3.5 w-3.5 text-[#7D1E28]" aria-hidden="true" />
                           <span>{content.modal.dateLabel}</span>
                         </label>
                         <input
@@ -250,7 +250,7 @@ export default function ReservationModal({
                             setErrors((prev) => ({ ...prev, date: undefined }));
                           }}
                           aria-invalid={Boolean(errors.date)}
-                          className="mt-1.5 w-full min-h-[44px] rounded-sm border border-[#C8BEB0] bg-[#F5EFE6] px-2.5 py-2 text-base sm:text-sm text-[#161311] tabular-nums focus:border-[#9A4B2A] focus:outline-none focus:ring-1 focus:ring-[#9A4B2A]"
+                          className="mt-1.5 w-full min-h-[44px] rounded-sm border border-[#C8BEB0] bg-[#F5EFE6] px-2.5 py-2 text-base sm:text-sm text-[#141110] tabular-nums focus:border-[#7D1E28] focus:outline-none focus:ring-1 focus:ring-[#7D1E28]"
                         />
                       </div>
 
@@ -260,7 +260,7 @@ export default function ReservationModal({
                           htmlFor="res-time"
                           className="flex items-center gap-1.5 text-xs font-medium text-[#413B36]"
                         >
-                          <Clock className="h-3.5 w-3.5 text-[#9A4B2A]" aria-hidden="true" />
+                          <Clock className="h-3.5 w-3.5 text-[#7D1E28]" aria-hidden="true" />
                           <span>{content.modal.timeLabel}</span>
                         </label>
                         <select
@@ -271,7 +271,7 @@ export default function ReservationModal({
                             setErrors((prev) => ({ ...prev, time: undefined }));
                           }}
                           aria-invalid={Boolean(errors.time)}
-                          className="mt-1.5 w-full min-h-[44px] rounded-sm border border-[#C8BEB0] bg-[#F5EFE6] px-2.5 py-2 text-base sm:text-sm text-[#161311] tabular-nums focus:border-[#9A4B2A] focus:outline-none focus:ring-1 focus:ring-[#9A4B2A]"
+                          className="mt-1.5 w-full min-h-[44px] rounded-sm border border-[#C8BEB0] bg-[#F5EFE6] px-2.5 py-2 text-base sm:text-sm text-[#141110] tabular-nums focus:border-[#7D1E28] focus:outline-none focus:ring-1 focus:ring-[#7D1E28]"
                         >
                           {DINING_TIME_SLOTS.map((slot) => (
                             <option key={slot} value={slot}>
@@ -287,7 +287,7 @@ export default function ReservationModal({
                           htmlFor="res-guests"
                           className="flex items-center gap-1.5 text-xs font-medium text-[#413B36]"
                         >
-                          <Users className="h-3.5 w-3.5 text-[#9A4B2A]" aria-hidden="true" />
+                          <Users className="h-3.5 w-3.5 text-[#7D1E28]" aria-hidden="true" />
                           <span>{content.modal.guestsLabel}</span>
                         </label>
                         <input
@@ -302,7 +302,7 @@ export default function ReservationModal({
                             setErrors((prev) => ({ ...prev, guests: undefined }));
                           }}
                           aria-invalid={Boolean(errors.guests)}
-                          className="mt-1.5 w-full min-h-[44px] rounded-sm border border-[#C8BEB0] bg-[#F5EFE6] px-2.5 py-2 text-base sm:text-sm text-[#161311] tabular-nums focus:border-[#9A4B2A] focus:outline-none focus:ring-1 focus:ring-[#9A4B2A]"
+                          className="mt-1.5 w-full min-h-[44px] rounded-sm border border-[#C8BEB0] bg-[#F5EFE6] px-2.5 py-2 text-base sm:text-sm text-[#141110] tabular-nums focus:border-[#7D1E28] focus:outline-none focus:ring-1 focus:ring-[#7D1E28]"
                         />
                       </div>
                     </div>
@@ -311,7 +311,7 @@ export default function ReservationModal({
                     {(errors.date || errors.time || errors.guests) && (
                       <div
                         role="alert"
-                        className="flex items-start gap-2 rounded-sm border border-[#9A4B2A]/45 bg-[#9A4B2A]/10 p-3 text-xs text-[#7C3419]"
+                        className="flex items-start gap-2 rounded-sm border border-[#7D1E28]/45 bg-[#7D1E28]/10 p-3 text-xs text-[#63151D]"
                       >
                         <AlertCircle className="h-4 w-4 shrink-0 mt-0.5" aria-hidden="true" />
                         <div className="space-y-1">
@@ -336,13 +336,13 @@ export default function ReservationModal({
                         value={notes}
                         onChange={(e) => setNotes(e.target.value)}
                         placeholder={content.modal.notesPlaceholder}
-                        className="mt-1.5 w-full min-h-[44px] rounded-sm border border-[#C8BEB0] bg-[#F5EFE6] px-3 py-2 text-base sm:text-sm text-[#161311] placeholder:text-[#786E65] focus:border-[#9A4B2A] focus:outline-none focus:ring-1 focus:ring-[#9A4B2A]"
+                        className="mt-1.5 w-full min-h-[44px] rounded-sm border border-[#C8BEB0] bg-[#F5EFE6] px-3 py-2 text-base sm:text-sm text-[#141110] placeholder:text-[#786E65] focus:border-[#7D1E28] focus:outline-none focus:ring-1 focus:ring-[#7D1E28]"
                       />
                     </div>
 
                     <button
                       type="submit"
-                      className="press-feedback inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-sm border border-[#161311] bg-transparent px-5 py-2.5 text-sm font-semibold text-[#161311] hover:bg-[#161311] hover:text-[#FAF7F2] cursor-pointer focus-visible:outline-2 focus-visible:outline-[#9A4B2A]"
+                      className="press-feedback inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-sm border border-[#141110] bg-transparent px-5 py-2.5 text-sm font-semibold text-[#141110] hover:bg-[#141110] hover:text-[#FAF7F2] cursor-pointer focus-visible:outline-2 focus-visible:outline-[#7D1E28]"
                     >
                       <MessageCircle className="h-4 w-4" aria-hidden="true" />
                       <span>{content.modal.submitCta}</span>
@@ -358,7 +358,7 @@ export default function ReservationModal({
                   href={RESTAURANT_LINKS.theFork}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-medium text-[#161311] underline decoration-[#9A4B2A]/60 underline-offset-4 hover:text-[#9A4B2A] transition-colors"
+                  className="font-medium text-[#141110] underline decoration-[#7D1E28]/60 underline-offset-4 hover:text-[#7D1E28] transition-colors"
                 >
                   {content.modal.theForkLinkText}
                 </a>

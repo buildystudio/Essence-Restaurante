@@ -28,7 +28,7 @@ export default function FooterSection({
   return (
     <footer
       id="contactos"
-      className="scroll-mt-20 relative overflow-hidden border-t border-[#DDD3C5] bg-[#EAE0D2] text-[#161311]"
+      className="scroll-mt-20 relative overflow-hidden border-t border-[#DDD3C5] bg-[#EAE0D2] text-[#141110]"
     >
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8 pt-16 sm:pt-20 pb-10">
         {/* Top Editorial Heading & Direct Action Bar */}
@@ -37,9 +37,9 @@ export default function FooterSection({
             <div className="flex items-center gap-3">
               <span
                 aria-hidden="true"
-                className="h-[1px] w-8 bg-[#9A4B2A]"
+                className="h-[1px] w-8 bg-[#7D1E28]"
               />
-              <p className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-[#9A4B2A]">
+              <p className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-[#7D1E28]">
                 {content.footer.kicker}
               </p>
             </div>
@@ -53,7 +53,7 @@ export default function FooterSection({
             <button
               type="button"
               onClick={onOpenReserve}
-              className="press-feedback hover-lift inline-flex min-h-[44px] items-center justify-center gap-2 rounded-sm bg-[#161311] px-5 py-2.5 text-sm font-medium text-[#FAF7F2] whitespace-nowrap hover:bg-[#9A4B2A] cursor-pointer focus-visible:outline-2 focus-visible:outline-[#9A4B2A]"
+              className="press-feedback hover-lift inline-flex min-h-[44px] items-center justify-center gap-2 rounded-sm bg-[#141110] px-5 py-2.5 text-sm font-medium text-[#FAF7F2] whitespace-nowrap hover:bg-[#7D1E28] cursor-pointer focus-visible:outline-2 focus-visible:outline-[#7D1E28]"
             >
               <CalendarCheck className="h-4 w-4" aria-hidden="true" />
               <span>{content.footer.ctaReserve}</span>
@@ -65,7 +65,7 @@ export default function FooterSection({
               rel="noopener noreferrer"
               className="press-feedback hover-lift inline-flex min-h-[44px] items-center justify-center gap-2 rounded-sm border border-[#161311]/25 bg-[#FAF7F2] px-4 py-2.5 text-sm font-medium text-[#161311] whitespace-nowrap hover:border-[#161311] focus-visible:outline-2 focus-visible:outline-[#9A4B2A]"
             >
-              <MessageCircle className="h-4 w-4 text-[#9A4B2A]" aria-hidden="true" />
+              <MessageCircle className="h-4 w-4 text-[#7D1E28]" aria-hidden="true" />
               <span>{content.footer.ctaWhatsApp}</span>
             </a>
 
@@ -73,7 +73,7 @@ export default function FooterSection({
               href={RESTAURANT_LINKS.phoneHref}
               className="press-feedback hover-lift inline-flex min-h-[44px] items-center justify-center gap-2 rounded-sm border border-[#161311]/25 bg-[#FAF7F2] px-4 py-2.5 text-sm font-medium text-[#161311] whitespace-nowrap tabular-nums hover:border-[#161311] focus-visible:outline-2 focus-visible:outline-[#9A4B2A]"
             >
-              <Phone className="h-4 w-4 text-[#9A4B2A]" aria-hidden="true" />
+              <Phone className="h-4 w-4 text-[#7D1E28]" aria-hidden="true" />
               <span>{content.footer.ctaCall}</span>
             </a>
 
@@ -83,7 +83,7 @@ export default function FooterSection({
               rel="noopener noreferrer"
               className="press-feedback hover-lift inline-flex min-h-[44px] items-center justify-center gap-2 rounded-sm border border-[#161311]/25 bg-[#FAF7F2] px-4 py-2.5 text-sm font-medium text-[#161311] whitespace-nowrap hover:border-[#161311] focus-visible:outline-2 focus-visible:outline-[#9A4B2A]"
             >
-              <MapPin className="h-4 w-4 text-[#9A4B2A]" aria-hidden="true" />
+              <MapPin className="h-4 w-4 text-[#7D1E28]" aria-hidden="true" />
               <span>{content.footer.ctaDirections}</span>
             </a>
           </div>
@@ -108,7 +108,7 @@ export default function FooterSection({
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={content.footer.instagramLabel}
-                className="inline-flex items-center gap-2 text-sm font-medium text-[#161311] hover:text-[#9A4B2A] transition-colors focus-visible:outline-2 focus-visible:outline-[#9A4B2A] rounded-sm"
+                className="inline-flex items-center gap-2 text-sm font-medium text-[#141110] hover:text-[#7D1E28] transition-colors focus-visible:outline-2 focus-visible:outline-[#7D1E28] rounded-sm"
               >
                 <Instagram className="h-4 w-4" aria-hidden="true" />
                 <span>@essence.restaurante</span>
@@ -118,9 +118,9 @@ export default function FooterSection({
                 href="/downloads/essence-carta-editorial.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-sm font-medium text-[#161311] hover:text-[#9A4B2A] transition-colors focus-visible:outline-2 focus-visible:outline-[#9A4B2A] rounded-sm"
+                className="inline-flex items-center gap-1.5 text-sm font-medium text-[#141110] hover:text-[#7D1E28] transition-colors focus-visible:outline-2 focus-visible:outline-[#7D1E28] rounded-sm"
               >
-                <FileText className="h-4 w-4 text-[#9A4B2A]" aria-hidden="true" />
+                <FileText className="h-4 w-4 text-[#7D1E28]" aria-hidden="true" />
                 <span>{content.menu.downloadPdfCta}</span>
               </a>
             </div>
@@ -136,7 +136,7 @@ export default function FooterSection({
               <p className="text-sm text-[#413B36] tabular-nums">
                 {content.footer.hoursKitchen}
               </p>
-              <p className="font-mono text-xs uppercase tracking-[0.06em] text-[#9A4B2A] font-medium pt-1.5">
+              <p className="font-mono text-xs uppercase tracking-[0.06em] text-[#7D1E28] font-medium pt-1.5">
                 {content.footer.hoursSunday}
               </p>
             </div>
@@ -149,16 +149,16 @@ export default function FooterSection({
             </p>
             <ul className="mt-3 space-y-2.5 text-sm text-[#2B2623]">
               <li className="flex items-center gap-2.5">
-                <Sun className="h-4 w-4 text-[#9A4B2A] shrink-0" aria-hidden="true" />
+                <Sun className="h-4 w-4 text-[#7D1E28] shrink-0" aria-hidden="true" />
                 <span>{content.footer.serviceTerrace}</span>
               </li>
               <li className="flex items-center gap-2.5">
-                <Users className="h-4 w-4 text-[#9A4B2A] shrink-0" aria-hidden="true" />
+                <Users className="h-4 w-4 text-[#7D1E28] shrink-0" aria-hidden="true" />
                 <span>{content.footer.serviceEvents}</span>
               </li>
               <li className="flex items-center gap-2.5">
                 <ShoppingBag
-                  className="h-4 w-4 text-[#9A4B2A] shrink-0"
+                  className="h-4 w-4 text-[#7D1E28] shrink-0"
                   aria-hidden="true"
                 />
                 <span>
@@ -167,7 +167,7 @@ export default function FooterSection({
                     href={RESTAURANT_LINKS.uberEats}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="underline decoration-[#9A4B2A]/60 underline-offset-4 hover:text-[#9A4B2A] transition-colors"
+                    className="underline decoration-[#7D1E28]/60 underline-offset-4 hover:text-[#7D1E28] transition-colors"
                   >
                     ({content.footer.takeawayLinkLabel})
                   </a>

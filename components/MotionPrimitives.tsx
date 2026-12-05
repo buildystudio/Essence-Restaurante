@@ -36,7 +36,7 @@ export function ScrollReadingProgress() {
     <motion.div
       aria-hidden="true"
       style={{ scaleX }}
-      className="fixed top-0 left-0 right-0 z-50 h-[2px] origin-left bg-[#9A4B2A] pointer-events-none"
+      className="fixed top-0 left-0 right-0 z-50 h-[2px] origin-left bg-[#7D1E28] pointer-events-none"
     />
   );
 }
