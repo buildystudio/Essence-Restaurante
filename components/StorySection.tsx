@@ -3,6 +3,7 @@
 import Image from 'next/image';
 import { ArrowUpRight } from 'lucide-react';
 import storyWineRackImg from '@/src/assets/images/essence-story-winerack.jpg';
+import diningRoomImg from '@/src/assets/images/essence-gmaps-dining-room.jpg';
 import canvaMenuCoverImg from '@/src/assets/canva/essence-menu-cover.png';
 import canvaMenuPhilosophyImg from '@/src/assets/canva/essence-menu-philosophy.png';
 import { LocaleContent } from '@/lib/essence-content';
@@ -23,6 +24,27 @@ export default function StorySection({ content }: StorySectionProps) {
       className="scroll-mt-20 relative py-20 sm:py-24 lg:py-32 bg-[#F5EFE6] overflow-x-clip"
     >
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
+        {/* Mobile & Tablet Widescreen Dining Room Architecture Preview (shown on lg+ directly in Hero) */}
+        <div className="mb-10 lg:hidden">
+          <ImageCurtain className="relative aspect-[16/9] w-full overflow-hidden rounded-sm border border-[#DDD3C5] bg-[#EAE0D2]">
+            <Image
+              src={diningRoomImg}
+              alt="Essence Restaurante Lisbon — Parque das Nações dining room with emerald velvet chairs and Azulejo floor"
+              fill
+              sizes="100vw"
+              className="object-cover object-[18%_center]"
+            />
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#141110]/65 to-transparent"
+            />
+            <span className="pointer-events-none absolute bottom-3 left-3 inline-flex items-center gap-1.5 rounded-sm border border-[#FAF7F2]/25 bg-[#163832]/85 px-2.5 py-1 font-mono text-[10px] tracking-[0.12em] uppercase text-[#FAF7F2] backdrop-blur-sm">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#E4BE74]" aria-hidden="true" />
+              {content.hero.photoRoomTag}
+            </span>
+          </ImageCurtain>
+        </div>
+
         <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch gap-10 lg:gap-16">
           {/* Left: Real 3:4 Portrait Wine Rack & Brass Lighting Photograph */}
           <div className="lg:col-span-6 flex flex-col">

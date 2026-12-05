@@ -10,6 +10,7 @@ import {
 } from 'motion/react';
 import { ArrowDownRight } from 'lucide-react';
 import heroReservadoImg from '@/src/assets/images/essence-hero-reservado.jpg';
+import diningRoomImg from '@/src/assets/images/essence-gmaps-dining-room.jpg';
 import { LocaleContent } from '@/lib/essence-content';
 import { EditorialReveal } from './MotionPrimitives';
 
@@ -63,13 +64,21 @@ export default function HeroAndTrust({
         ref={heroRef}
         className="relative isolate flex min-h-[84svh] lg:min-h-[86svh] w-full flex-col justify-between overflow-hidden bg-[#141110]"
       >
-        {/* Subtle Velvet Burgundy ambient radial lighting */}
+        {/* Subtle Velvet Burgundy & Emerald-Teal ambient radial lighting */}
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -top-24 -left-24 h-[520px] w-[520px] rounded-full opacity-35"
           style={{
             background:
               'radial-gradient(circle, rgba(125,30,40,0.52) 0%, rgba(20,17,16,0) 70%)',
+          }}
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none hidden lg:block absolute -bottom-24 right-0 h-[540px] w-[540px] rounded-full opacity-40"
+          style={{
+            background:
+              'radial-gradient(circle, rgba(22,56,50,0.55) 0%, rgba(20,17,16,0) 72%)',
           }}
         />
 
@@ -111,7 +120,7 @@ export default function HeroAndTrust({
         <div className="relative z-10 mx-auto w-full max-w-[1240px] px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14 my-auto">
           <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-10 lg:gap-12">
             {/* Left: Monumental Typography & Actions */}
-            <div className="lg:col-span-7 pt-20 sm:pt-24 lg:pt-0">
+            <div className="lg:col-span-6 pt-20 sm:pt-24 lg:pt-0">
               <div className="hero-reveal-1 flex items-center gap-3">
                 <span
                   aria-hidden="true"
@@ -152,26 +161,51 @@ export default function HeroAndTrust({
               </div>
             </div>
 
-            {/* Right: Desktop 3:4 Portrait Stage preserving ESSENCE Neon Sign & RESERVADO Table */}
-            <div className="hidden lg:block lg:col-span-5">
-              <div className="relative aspect-[3/4] w-full max-w-[440px] ml-auto overflow-hidden rounded-sm border border-[#E4BE74]/25 bg-[#1F1918] shadow-2xl">
-                <motion.div
-                  style={shouldReduceMotion ? undefined : { y: bgTranslateY, scale: 1.04 }}
-                  className="relative h-full w-full will-change-transform"
-                >
+            {/* Right: Desktop Architectural Dining Room 16:10 Stage + Evening RESERVADO Inset */}
+            <div className="hidden lg:block lg:col-span-6">
+              <div className="relative pb-10">
+                <div className="relative aspect-[16/10] w-full overflow-hidden rounded-sm border border-[#E4BE74]/30 bg-[#1F1918] shadow-2xl">
+                  <motion.div
+                    style={shouldReduceMotion ? undefined : { y: bgTranslateY, scale: 1.04 }}
+                    className="relative h-full w-full will-change-transform"
+                  >
+                    <Image
+                      src={diningRoomImg}
+                      alt="Essence Restaurante Lisbon — Parque das Nações dining room with emerald velvet chairs, Azulejo tile floor, backlit wood bar, and brass lamps"
+                      fill
+                      priority
+                      sizes="(max-width: 1280px) 50vw, 600px"
+                      className="hero-photo-settle object-cover object-[18%_center]"
+                    />
+                  </motion.div>
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#141110]/70 via-[#141110]/20 to-transparent"
+                  />
+                  <span className="pointer-events-none absolute bottom-3.5 left-4 inline-flex items-center gap-2 rounded-sm border border-[#FAF7F2]/25 bg-[#163832]/85 px-2.5 py-1 font-mono text-[10px] tracking-[0.12em] uppercase text-[#FAF7F2] backdrop-blur-sm">
+                    <span className="h-1.5 w-1.5 rounded-full bg-[#E4BE74]" aria-hidden="true" />
+                    {content.hero.photoRoomTag}
+                  </span>
+                </div>
+
+                {/* Inset Evening Detail Card: ESSENCE Neon + RESERVADO Table */}
+                <div className="absolute right-5 bottom-0 w-[144px] xl:w-[164px] aspect-[3/4] overflow-hidden rounded-sm border-2 border-[#141110] ring-1 ring-[#E4BE74]/45 bg-[#141110] shadow-2xl">
                   <Image
                     src={heroReservadoImg}
-                    alt="Essence Restaurante Lisbon — velvet curtains, vertical ESSENCE neon sign, wine glasses, and RESERVADO table"
+                    alt="Essence Restaurante Lisbon — velvet curtains, vertical ESSENCE neon sign, and RESERVADO table"
                     fill
                     priority
-                    sizes="(max-width: 1280px) 40vw, 440px"
-                    className="hero-photo-settle object-cover object-center"
+                    sizes="170px"
+                    className="object-cover object-center"
                   />
-                </motion.div>
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#141110]/35 via-transparent to-transparent"
-                />
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-[#141110]/85 to-transparent"
+                  />
+                  <span className="pointer-events-none absolute bottom-2 left-2.5 right-2.5 font-mono text-[9px] tracking-[0.1em] uppercase text-[#EAE0D2] truncate">
+                    {content.hero.photoCornerTag}
+                  </span>
+                </div>
               </div>
             </div>
           </div>

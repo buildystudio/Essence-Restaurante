@@ -42,6 +42,8 @@ export interface LocaleContent {
     subheadline: string;
     ctaPrimary: string;
     ctaSecondary: string;
+    photoRoomTag: string;
+    photoCornerTag: string;
   };
   trust: {
     googleScore: string;
@@ -76,7 +78,14 @@ export interface LocaleContent {
     items: Record<MenuTabId, MenuDish[]>;
     groupCta: string;
     groupNote: string;
+    galleryKicker: string;
+    photoPregoTag: string;
+    photoPregoCaption: string;
+    photoNatasTag: string;
+    photoNatasCaption: string;
     photoTartareCaption: string;
+    photoCroquetesCaption: string;
+    photoPicaPauCaption: string;
     photoMoquecaCaption: string;
     photoPatoCaption: string;
     photoRobaloCaption: string;
@@ -103,6 +112,7 @@ export interface LocaleContent {
     pressTag: string;
     pressQuote: string;
     pressLinkLabel: string;
+    googleMapsLinkLabel: string;
     items: ReviewItem[];
   };
   modal: {
@@ -177,7 +187,7 @@ export const RESTAURANT_LINKS = {
   phoneHref: 'tel:+351965554155',
   phoneDisplay: '+351 965 554 155',
   googleMaps:
-    'https://www.google.com/maps/search/?api=1&query=Essence+Restaurante+Alameda+dos+Oceanos+1+Lisboa',
+    'https://www.google.com/maps/place/Essence+Restaurante/@38.7552505,-9.09709,17z/data=!3m1!4b1!4m6!3m5!1s0xd19310deee794cb:0xdebf3791b69b13b3!8m2!3d38.7552505!4d-9.09709!16s%2Fg%2F11yskrrmcb',
   instagram: 'https://www.instagram.com/essence.restaurante/',
   livroReclamacoes: 'https://www.livroreclamacoes.pt/Inicio/',
 } as const;
@@ -210,6 +220,8 @@ export const CONTENT: Record<Locale, LocaleContent> = {
         'Cozinha de conforto com toque contemporâneo, pratos para partilhar e esplanada na Alameda dos Oceanos.',
       ctaPrimary: 'Reservar Mesa',
       ctaSecondary: 'Ver Carta',
+      photoRoomTag: 'O Salão · Azulejos & Veludo',
+      photoCornerTag: 'Mesa Privada · ESSENCE',
     },
     trust: {
       googleScore: '4.6 ★ Google',
@@ -454,7 +466,14 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       },
       groupCta: 'Reservar Mesa para Grupo',
       groupNote: 'Quer preparar um menu de partilha personalizado? Fale connosco no WhatsApp.',
+      galleryKicker: 'Na Cozinha · Da Entrada à Sobremesa',
+      photoPregoTag: 'Prato Principal',
+      photoPregoCaption: 'Prego do lombo · Bolo do caco, presunto, Queijo da Serra e batata frita',
+      photoNatasTag: 'Só Mais Uma',
+      photoNatasCaption: 'Natas do céu 18+ · Gelado de natas, doce de ovos, bolacha e canela',
       photoTartareCaption: 'Tártaro sem cerimónias · Brioche tostado e parmesão',
+      photoCroquetesCaption: 'Croquetes de novilho · Mostarda artesanal e ervas frescas',
+      photoPicaPauCaption: 'Pica-pau de lombo · Molho apurado de alho e pickle de cebola roxa',
       photoMoquecaCaption: 'Moqueca sem vergonha · Corvina e camarão em leite de coco',
       photoPatoCaption: 'Pato confitado · Arroz cremoso de cogumelos e queijo da ilha',
       photoRobaloCaption: 'Robalo sem pudor · Puré vibrante e legumes salteados',
@@ -473,7 +492,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       statTotalLabel: 'Capacidade total (Buyout)',
       ctaWhatsApp: 'Pedir Proposta via WhatsApp',
       secondaryNote: 'Resposta direta pela equipa de gestão · Sem intermediários',
-      photoCaption: 'Petiscos de assinatura & cocktails · Cortinas de veludo na sala',
+      photoCaption: 'Ao balcão & à mesa · Barman, petiscos com caviar, partilha e cocktails de autor',
     },
     reviews: {
       kicker: 'Na Imprensa & À Mesa',
@@ -482,6 +501,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       pressQuote:
         '“Comida portuguesa com alma: é assim o novo restaurante do Parque das Nações.”',
       pressLinkLabel: 'Ler artigo na NiT',
+      googleMapsLinkLabel: 'Fotos & Críticas Google (4.6 ★)',
       items: [
         {
           id: 'rev-1',
@@ -605,6 +625,8 @@ export const CONTENT: Record<Locale, LocaleContent> = {
         'Contemporary Portuguese comfort cuisine, generous sharing plates, and a sunny terrace on Alameda dos Oceanos.',
       ctaPrimary: 'Book a Table',
       ctaSecondary: 'Explore Menu',
+      photoRoomTag: 'The Room · Azulejo & Velvet',
+      photoCornerTag: 'Evening Corner · ESSENCE',
     },
     trust: {
       googleScore: '4.6 ★ Google',
@@ -849,7 +871,14 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       },
       groupCta: 'Book a Group Table',
       groupNote: 'Planning a bespoke sharing menu for your table? Reach us directly on WhatsApp.',
+      galleryKicker: 'From the Kitchen · Starters to Dessert',
+      photoPregoTag: 'Main Course',
+      photoPregoCaption: 'Prego do lombo · Beef tenderloin on bolo do caco, Serra cheese & fries',
+      photoNatasTag: 'Dessert',
+      photoNatasCaption: 'Natas do céu 18+ · Whipped cream gelato, sweet egg curd & biscuit crumble',
       photoTartareCaption: 'Tártaro sem cerimónias · Toasted brioche & aged parmesan',
+      photoCroquetesCaption: 'Croquetes de novilho · House-made beef croquettes with mustard dip',
+      photoPicaPauCaption: 'Pica-pau de lombo · Seared tenderloin in garlic jus & pickled red onion',
       photoMoquecaCaption: 'Moqueca sem vergonha · Corvina & prawns in coconut-lime sauce',
       photoPatoCaption: 'Pato confitado · Creamy mushroom risotto & Azores island cheese',
       photoRobaloCaption: 'Robalo sem pudor · Crispy sea bass, purée & charred greens',
@@ -868,7 +897,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       statTotalLabel: 'Full-venue buyout capacity',
       ctaWhatsApp: 'Request Proposal via WhatsApp',
       secondaryNote: 'Direct response from our management team · No middlemen',
-      photoCaption: 'Signature sharing bites & cocktails · Velvet-curtained dining room',
+      photoCaption: 'Bar craft & private dining · Our bartender, caviar petiscos, sharing table & cocktails',
     },
     reviews: {
       kicker: 'Press & Guest Voices',
@@ -877,6 +906,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       pressQuote:
         '“Portuguese food with soul: inside the new must-visit restaurant in Parque das Nações.”',
       pressLinkLabel: 'Read the NiT feature',
+      googleMapsLinkLabel: 'Google Maps Photos & Reviews (4.6 ★)',
       items: [
         {
           id: 'rev-1',
@@ -1000,6 +1030,8 @@ export const CONTENT: Record<Locale, LocaleContent> = {
         'Cocina de confort con acento contemporáneo, platos para compartir y terraza soleada en Alameda dos Oceanos.',
       ctaPrimary: 'Reservar Mesa',
       ctaSecondary: 'Ver Carta',
+      photoRoomTag: 'El Salón · Azulejo y Terciopelo',
+      photoCornerTag: 'Rincón Privado · ESSENCE',
     },
     trust: {
       googleScore: '4.6 ★ Google',
@@ -1244,7 +1276,14 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       },
       groupCta: 'Reservar para Grupo',
       groupNote: '¿Buscas un menú de grupo a medida? Escríbenos directamente por WhatsApp.',
+      galleryKicker: 'De la Cocina · Entrantes al Postre',
+      photoPregoTag: 'Plato Principal',
+      photoPregoCaption: 'Prego do lombo · Solomillo en bolo do caco, queso Serra y patatas fritas',
+      photoNatasTag: 'Postre',
+      photoNatasCaption: 'Natas do céu 18+ · Helado de nata, dulce de huevo, galleta y canela',
       photoTartareCaption: 'Tártaro sem cerimónias · Brioche tostado y parmesano',
+      photoCroquetesCaption: 'Croquetes de novilho · Croquetas artesanales de ternera con mostaza y miel',
+      photoPicaPauCaption: 'Pica-pau de lombo · Dados de solomillo al ajillo con cebolla encurtida',
       photoMoquecaCaption: 'Moqueca sem vergonha · Corvina y langostinos en leche de coco',
       photoPatoCaption: 'Pato confitado · Arroz cremoso de setas y queso de las Azores',
       photoRobaloCaption: 'Robalo sem pudor · Lubina crujiente y puré de temporada',
@@ -1263,7 +1302,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       statTotalLabel: 'Aforo completo (Exclusiva)',
       ctaWhatsApp: 'Solicitar Propuesta por WhatsApp',
       secondaryNote: 'Trato directo con dirección · Sin intermediarios',
-      photoCaption: 'Tapas de autor y cócteles · Ambiente íntimo tras cortinas burdeos',
+      photoCaption: 'En la barra y en la mesa · Coctelería de autor, tapas y platos al centro',
     },
     reviews: {
       kicker: 'Prensa y Opiniones',
@@ -1272,6 +1311,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       pressQuote:
         '“Cocina portuguesa con alma: así es el nuevo restaurante de Parque das Nações.”',
       pressLinkLabel: 'Leer artículo en NiT',
+      googleMapsLinkLabel: 'Fotos y Reseñas Google (4.6 ★)',
       items: [
         {
           id: 'rev-1',
@@ -1395,6 +1435,8 @@ export const CONTENT: Record<Locale, LocaleContent> = {
         'Cuisine réconfortante aux accents contemporains, assiettes à partager et belle terrasse sur l’Alameda dos Oceanos.',
       ctaPrimary: 'Réserver une Table',
       ctaSecondary: 'Voir la Carte',
+      photoRoomTag: 'La Salle · Azulejos & Velours',
+      photoCornerTag: 'Coin Privé · ESSENCE',
     },
     trust: {
       googleScore: '4.6 ★ Google',
@@ -1639,7 +1681,14 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       },
       groupCta: 'Réserver pour un Groupe',
       groupNote: 'Envie d’un menu de partage sur mesure ? Écrivez-nous directement sur WhatsApp.',
+      galleryKicker: 'En Cuisine · De l’Entrée au Dessert',
+      photoPregoTag: 'Plat Signature',
+      photoPregoCaption: 'Prego do lombo · Filet de bœuf, bolo do caco, fromage Serra & frites',
+      photoNatasTag: 'Dessert',
+      photoNatasCaption: 'Natas do céu 18+ · Crème fouettée glacée, dulce aux œufs & crumble',
       photoTartareCaption: 'Tártaro sem cerimónias · Brioche dorée et parmesan affiné',
+      photoCroquetesCaption: 'Croquetes de novilho · Croquettes maison de veau et moutarde au miel',
+      photoPicaPauCaption: 'Pica-pau de lombo · Quasi de bœuf au jus d’ail et pickles d’oignon rouge',
       photoMoquecaCaption: 'Moqueca sem vergonha · Maigre et crevettes au lait de coco',
       photoPatoCaption: 'Pato confitado · Risotto crémeux aux champignons & fromage des Açores',
       photoRobaloCaption: 'Robalo sem pudor · Bar croustillant et purée de saison',
@@ -1658,7 +1707,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       statTotalLabel: 'Capacité privatisation totale',
       ctaWhatsApp: 'Demander un Devis via WhatsApp',
       secondaryNote: 'Réponse directe par la direction · Sans intermédiaire',
-      photoCaption: 'Bouchées signature & cocktails · Rideaux de velours bordeaux',
+      photoCaption: 'Au bar et à table · Bartender, bouchées caviar, grandes tablées & cocktails',
     },
     reviews: {
       kicker: 'Presse & Avis Clients',
@@ -1667,6 +1716,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       pressQuote:
         '« Cuisine portugaise avec âme : découvrez le nouveau restaurant du Parque das Nações. »',
       pressLinkLabel: 'Lire l’article sur NiT',
+      googleMapsLinkLabel: 'Photos & Avis Google (4.6 ★)',
       items: [
         {
           id: 'rev-1',
@@ -1790,6 +1840,8 @@ export const CONTENT: Record<Locale, LocaleContent> = {
         'Zeitgenössische Komfortküche, Teller zum Teilen und eine sonnige Esplanada an der Alameda dos Oceanos.',
       ctaPrimary: 'Tisch reservieren',
       ctaSecondary: 'Zur Speisekarte',
+      photoRoomTag: 'Der Gastraum · Azulejos & Samt',
+      photoCornerTag: 'Separee-Ecke · ESSENCE',
     },
     trust: {
       googleScore: '4.6 ★ Google',
@@ -2034,7 +2086,14 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       },
       groupCta: 'Tisch für Gruppe anfragen',
       groupNote: 'Individuelles Sharing-Menü gewünscht? Schreiben Sie uns direkt per WhatsApp.',
+      galleryKicker: 'Aus der Küche · Vom Petisco bis zum Dessert',
+      photoPregoTag: 'Hauptgericht',
+      photoPregoCaption: 'Prego do lombo · Rinderlende im Bolo do Caco, Serra-Käse & Pommes',
+      photoNatasTag: 'Dessert',
+      photoNatasCaption: 'Natas do céu 18+ · Rahmeis, Doce de Ovos, Keks-Crumble & Zimt',
       photoTartareCaption: 'Tártaro sem cerimónias · Geröstetes Brioche & gereifter Parmesan',
+      photoCroquetesCaption: 'Croquetes de novilho · Hausgemachte Rinderkroketten mit Senfdip',
+      photoPicaPauCaption: 'Pica-pau de lombo · Rindergeschnetzeltes im Knoblauch-Jus & roten Pickles',
       photoMoquecaCaption: 'Moqueca sem vergonha · Adlerfisch & Garnelen in Kokos-Limetten-Sauce',
       photoPatoCaption: 'Pato confitado · Cremiges Pilzrisotto & Azoren-Käse',
       photoRobaloCaption: 'Robalo sem pudor · Knuspriger Wolfsbarsch & Saisonpüree',
@@ -2053,7 +2112,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       statTotalLabel: 'Gesamtkapazität (Buyout)',
       ctaWhatsApp: 'Unverbindlich per WhatsApp anfragen',
       secondaryNote: 'Direkter Kontakt zur Geschäftsführung · Ohne Vermittler',
-      photoCaption: 'Signature-Petiscos & Cocktails · Samtvorhänge im Gastraum',
+      photoCaption: 'An Bar & Tafel · Bartender, Petiscos mit Kaviar, Sharing-Tisch & Cocktails',
     },
     reviews: {
       kicker: 'Presse & Gästestimmen',
@@ -2062,6 +2121,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
       pressQuote:
         '„Comida portuguesa com alma: so ist das neue Restaurant im Parque das Nações.“',
       pressLinkLabel: 'NiT-Artikel lesen',
+      googleMapsLinkLabel: 'Google Maps Fotos & Reviews (4.6 ★)',
       items: [
         {
           id: 'rev-1',

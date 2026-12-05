@@ -4,6 +4,8 @@ import Image from 'next/image';
 import { ArrowUpRight, MessageCircle } from 'lucide-react';
 import eventsPetiscosImg from '@/src/assets/images/essence-events-petiscos.jpg';
 import eventsCocktailImg from '@/src/assets/images/essence-events-cocktail.jpg';
+import bartenderImg from '@/src/assets/images/essence-gmaps-bartender.jpg';
+import eventsTableImg from '@/src/assets/images/essence-events-table.jpg';
 import { Locale, LocaleContent, RESTAURANT_LINKS } from '@/lib/essence-content';
 import { buildWhatsAppEventUrl } from '@/lib/essence-logic';
 import {
@@ -117,11 +119,26 @@ export default function EventsAndReviews({
               </EditorialReveal>
             </div>
 
-            {/* Right Dual Real Photos: Crispy Bites against Red Velvet + Signature Cocktail */}
+            {/* Right 2x2 Real Bar, Hospitality & Sharing Table Mosaic */}
             <div className="lg:col-span-6 flex flex-col">
-              <div className="grid grid-cols-2 gap-4 items-end">
-                <ImageCurtain className="relative overflow-hidden rounded-sm border border-[#312A25] bg-[#1F1918]">
-                  <ParallaxFrame offset={12} className="aspect-[3/4] w-full">
+              <div className="grid grid-cols-2 gap-3.5 sm:gap-4 pb-4">
+                <ImageCurtain className="relative overflow-hidden rounded-sm border border-[#E4BE74]/25 bg-[#1F1918]">
+                  <ParallaxFrame offset={10} className="aspect-[3/4] w-full">
+                    <Image
+                      src={bartenderImg}
+                      alt="Essence Restaurante bartender presenting four handcrafted cocktails behind the wood-mosaic bar"
+                      fill
+                      sizes="(max-width: 1024px) 50vw, 25vw"
+                      className="object-cover object-[center_18%]"
+                    />
+                  </ParallaxFrame>
+                </ImageCurtain>
+
+                <ImageCurtain
+                  delay={0.06}
+                  className="relative sm:translate-y-4 overflow-hidden rounded-sm border border-[#312A25] bg-[#1F1918]"
+                >
+                  <ParallaxFrame offset={16} className="aspect-[3/4] w-full">
                     <Image
                       src={eventsPetiscosImg}
                       alt="Crispy petiscos topped with caviar and microgreens presented in front of Essence Restaurante velvet curtains"
@@ -134,7 +151,22 @@ export default function EventsAndReviews({
 
                 <ImageCurtain
                   delay={0.08}
-                  className="relative sm:mb-8 overflow-hidden rounded-sm border border-[#312A25] bg-[#1F1918]"
+                  className="relative overflow-hidden rounded-sm border border-[#312A25] bg-[#1F1918]"
+                >
+                  <ParallaxFrame offset={12} className="aspect-[3/4] w-full">
+                    <Image
+                      src={eventsTableImg}
+                      alt="Sliced grilled steak with roasted garlic chips, crisp fries, brass lamp, and cocktail at Essence Restaurante table"
+                      fill
+                      sizes="(max-width: 1024px) 50vw, 25vw"
+                      className="object-cover object-center"
+                    />
+                  </ParallaxFrame>
+                </ImageCurtain>
+
+                <ImageCurtain
+                  delay={0.12}
+                  className="relative sm:translate-y-4 overflow-hidden rounded-sm border border-[#E4BE74]/25 bg-[#1F1918]"
                 >
                   <ParallaxFrame offset={18} className="aspect-[3/4] w-full">
                     <Image
@@ -147,7 +179,7 @@ export default function EventsAndReviews({
                   </ParallaxFrame>
                 </ImageCurtain>
               </div>
-              <p className="mt-3 font-mono text-[11px] text-[#A8A098]">
+              <p className="mt-4 font-mono text-[11px] text-[#A8A098]">
                 {content.events.photoCaption}
               </p>
             </div>
@@ -187,15 +219,26 @@ export default function EventsAndReviews({
                   {content.reviews.pressQuote}
                 </p>
               </div>
-              <a
-                href={RESTAURANT_LINKS.nitArticle}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="press-feedback hover-lift inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-sm border border-[#141110] px-5 py-2.5 text-sm font-medium text-[#141110] whitespace-nowrap shrink-0 hover:bg-[#141110] hover:text-[#FAF7F2] focus-visible:outline-2 focus-visible:outline-[#7D1E28]"
-              >
-                <span>{content.reviews.pressLinkLabel}</span>
-                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-              </a>
+              <div className="flex flex-wrap items-center gap-3 shrink-0">
+                <a
+                  href={RESTAURANT_LINKS.googleMaps}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="press-feedback hover-lift inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-sm border border-[#DDD3C5] bg-[#F5EFE6] px-4 py-2.5 text-xs sm:text-sm font-medium text-[#141110] whitespace-nowrap hover:border-[#7D1E28] hover:text-[#7D1E28] focus-visible:outline-2 focus-visible:outline-[#7D1E28]"
+                >
+                  <span>{content.reviews.googleMapsLinkLabel}</span>
+                  <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </a>
+                <a
+                  href={RESTAURANT_LINKS.nitArticle}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="press-feedback hover-lift inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-sm border border-[#141110] px-5 py-2.5 text-sm font-medium text-[#141110] whitespace-nowrap hover:bg-[#141110] hover:text-[#FAF7F2] focus-visible:outline-2 focus-visible:outline-[#7D1E28]"
+                >
+                  <span>{content.reviews.pressLinkLabel}</span>
+                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                </a>
+              </div>
             </div>
           </EditorialReveal>
 
