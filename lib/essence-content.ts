@@ -176,7 +176,7 @@ export const RESTAURANT_LINKS = {
   phoneDisplay: '+351 965 554 155',
   googleMaps:
     'https://www.google.com/maps/search/?api=1&query=Essence+Restaurante+Alameda+dos+Oceanos+1+Lisboa',
-  instagram: 'https://instagram.com/essencerestaurante',
+  instagram: 'https://www.instagram.com/essence.restaurante/',
   livroReclamacoes: 'https://www.livroreclamacoes.pt/Inicio/',
 } as const;
 

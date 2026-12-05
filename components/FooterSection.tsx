@@ -111,7 +111,7 @@ export default function FooterSection({
                 className="inline-flex items-center gap-2 text-sm font-medium text-[#161311] hover:text-[#9A4B2A] transition-colors focus-visible:outline-2 focus-visible:outline-[#9A4B2A] rounded-sm"
               >
                 <Instagram className="h-4 w-4" aria-hidden="true" />
-                <span>@essencerestaurante</span>
+                <span>@essence.restaurante</span>
               </a>
 
               <a
